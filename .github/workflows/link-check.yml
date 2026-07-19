@@ -1,0 +1,29 @@
+name: Link Check
+
+"on":
+  pull_request:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    name: Check Markdown Links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2
+        with:
+          args: --config lychee.toml --verbose './**/*.md'
+          fail: true
+        env:
+          # Authenticates github.com link checks so self-references resolve
+          # while the repo is private, and avoids API rate limits after.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

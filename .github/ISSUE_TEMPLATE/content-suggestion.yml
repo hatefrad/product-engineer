@@ -1,0 +1,17 @@
+name: Content suggestion
+description: Suggest an improvement to an existing track, topic, or resource
+labels: [content]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File or section
+      placeholder: topics/metrics/01-defining-success.md
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What should change and why
+    validations:
+      required: true

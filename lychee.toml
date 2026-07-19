@@ -1,0 +1,23 @@
+# Link checker configuration for https://github.com/lycheeverse/lychee.
+#
+# Note: accepting 403/429 and excluding YouTube (and the other domains below)
+# means CI cannot fully verify those links — resources links need occasional
+# manual verification (e.g. YouTube via the oEmbed endpoint).
+max_retries = 2
+retry_wait_time = 2
+timeout = 20
+accept = [200, 204, 206, 300, 301, 302, 303, 307, 308, 403, 429]
+
+exclude = [
+  # Amazon and some newsletter/course pages often block automated checks.
+  '^https://www\.amazon\.com/',
+  '^https://maven\.com/',
+  '^https://www\.lennysnewsletter\.com/',
+  '^https://www\.linkedin\.com/',
+
+  # These domains are useful resources but unreliable in CI link checks.
+  '^https://www\.youtube\.com/watch',
+  '^https://www\.foundersatwork\.com/',
+  '^https://www\.juliezhuo\.com/',
+  '^https://www\.mckinsey\.com/',
+]

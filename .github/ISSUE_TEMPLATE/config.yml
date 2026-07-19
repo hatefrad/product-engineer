@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Question or study-group thread
+    url: https://github.com/hatefrad/product-engineer/discussions
+    about: Questions and study-group coordination live in Discussions, not issues.

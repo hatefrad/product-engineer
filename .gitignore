@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Local tool and editor state
+.claude/
+.codex/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local agent planning notes
+docs/plans/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
+
+# Logs and generated output
+*.log
+tmp/
+temp/
+dist/
+build/
+coverage/

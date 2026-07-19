@@ -1,0 +1,21 @@
+name: New track or topic proposal
+description: Propose a new learning track or cross-track topic
+labels: [proposal]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options: [Track, Topic]
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Who is it for, and what transition or skill does it cover?
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Rough outline (phases or modules)

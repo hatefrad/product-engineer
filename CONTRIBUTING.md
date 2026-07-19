@@ -1,0 +1,30 @@
+# Contributing
+
+This project is early, but contributions are welcome if they improve clarity, accuracy, or usefulness for readers developing product engineering skills.
+
+## Good Contributions
+
+- Fix broken links, typos, formatting issues, or unclear phrasing
+- Suggest missing resources with a short annotation explaining why they matter
+- Add concrete examples, templates, or practice prompts that fit the existing style
+- Improve navigation between tracks and shared topics
+- Check [ROADMAP.md](ROADMAP.md) before proposing a new track or topic — it may already be planned
+- Open an issue for larger content proposals before writing a full module
+
+## Content Principles
+
+- Keep the focus on practical product engineering behavior, not generic career advice.
+- Prefer specific, observable practices over abstract encouragement.
+- Keep track content role-specific; use `topics/` for shared frameworks.
+- Preserve the existing module shape: context, concepts, practice, common mistakes, and next step. Case studies follow the source-fidelity method in [case-studies/README.md](case-studies/README.md); capstones follow the shared capstone structure (milestones, story bank mapping, done looks like).
+- Avoid adding resources without an annotation and a clear reason they belong.
+
+## Before Opening a PR
+
+- Read the relevant track or topic first so your change fits the local voice.
+- Check local links if you add or change Markdown links. CI runs the lychee link checker (`.github/workflows/link-check.yml`) on every push, but it excludes several domains that block automated checks (see lychee.toml), so verify those manually.
+- Keep changes focused; separate unrelated edits into separate PRs.
+
+## License
+
+By contributing, you agree that your contribution will be licensed under the same license as the project.
