@@ -1,7 +1,10 @@
 # Product Engineering
 
-[![Link Check](https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml/badge.svg)](https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+<p style="display: flex; gap: 10px;">
+  <a href="https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml"><img src="https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
+  <a href="https://github.com/hatefrad/product-engineer/actions/workflows/deploy.yml"><img src="https://github.com/hatefrad/product-engineer/actions/workflows/deploy.yml/badge.svg" alt="Deploy"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
+</p>
 
 A collection of learning paths for self-directed engineers, technical PMs, and engineering managers who want to develop product engineering skills — owning outcomes, not just outputs, and shaping what gets built, not just how.
 

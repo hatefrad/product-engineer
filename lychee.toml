@@ -14,6 +14,8 @@ exclude = [
   '^https://maven\.com/',
   '^https://www\.lennysnewsletter\.com/',
   '^https://www\.linkedin\.com/',
+  '^https://www\.orwellfoundation\.com/',
+  '^https://itrevolution\.com/',
 
   # These domains are useful resources but unreliable in CI link checks.
   '^https://www\.youtube\.com/watch',

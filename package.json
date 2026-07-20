@@ -1,0 +1,13 @@
+{
+  "name": "product-engineer",
+  "version": "1.0.0",
+  "description": "A collection of learning paths for self-directed engineers.",
+  "scripts": {
+    "docs:dev": "vitepress dev",
+    "docs:build": "vitepress build",
+    "docs:preview": "vitepress preview"
+  },
+  "devDependencies": {
+    "vitepress": "latest"
+  }
+}

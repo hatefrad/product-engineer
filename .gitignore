@@ -24,3 +24,8 @@ temp/
 dist/
 build/
 coverage/
+
+# Node and VitePress
+node_modules/
+.vitepress/dist/
+.vitepress/cache/
