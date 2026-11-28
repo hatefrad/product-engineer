@@ -24,7 +24,7 @@ For a product engineer, this is where credibility is won or lost. Anyone can pro
 
 An experiment tests a hypothesis, so the hypothesis has to be stated precisely enough to be wrong. The structure:
 
-> **If** we [specific change], **then** [primary metric] will [increase/decrease] by **at least** [minimum detectable effect], **because** [mechanism].
+> **If** we [specific change], **then** [primary metric] will [increase/decrease] by **at least** [the smallest effect worth acting on], **because** [mechanism].
 
 The "because" matters as much as the number — a mechanism is what makes the result interpretable and what you learn from whether or not it holds.
 
@@ -42,19 +42,25 @@ Why not just watch twenty metrics and act on whichever moves? Because of the mat
 
 $$1 - (0.95)^{20} \approx 0.64$$
 
-That's roughly a **64% chance** of at least one false positive when there's no real effect at all. This is why "we looked at everything and this one was significant" is not evidence — it's nearly a coin flip that inflated to a near-certainty. Guardrails and secondary metrics generate hypotheses and catch damage; only the pre-committed primary generates a conclusion.
+That's roughly a **64% chance** of at least one false positive when there's no real effect at all. This is why "we looked at everything and this one was significant" is not evidence — with twenty metrics and no real effect, you're more likely than not to find a "winner" anyway, and the odds only climb as you add metrics. Guardrails and secondary metrics generate hypotheses and catch damage; only the pre-committed primary generates a conclusion.
 
 ### 3. Significance, Power, and the Two Kinds of Error
 
-Three quantities determine the shape of your test, and you set all three **before** you start — together they fix the sample size you need.
+Four quantities determine the shape of your test, and you settle all of them **before** you start: your error tolerances, the smallest effect worth acting on, and the effect your sample can actually detect. Together they tell you how much data you need — and whether you can get it.
 
 **Significance level (α).** Conventionally 0.05. This is your tolerance for a **Type I error** — a false positive, declaring a winner when the variants are truly identical. Setting α = 0.05 means that on a test where the null is true, you accept a 5% chance of wrongly rejecting it.
 
 **Power (1 − β).** Conventionally 0.80. This is the probability the test **detects a real effect** of the size you care about, when such an effect genuinely exists. A **Type II error** (rate β) is a false negative — missing a real effect. Power of 80% means that even a correctly run test of a genuinely better variant will fail to reach significance 20% of the time. That number surprises people, and it's why a single non-significant result is weak evidence of no effect (module 03 lives here).
 
-**Minimum detectable effect (MDE).** The smallest improvement you'd actually care about. Smaller MDE means a larger sample — recall from module 01 that sample size scales with roughly the inverse square of the effect.
+**The smallest effect worth acting on.** A product decision, not a statistical one: the smallest true improvement that would justify shipping, given what the change costs to build, maintain, and explain. You set it from the economics of the decision — before you know anything about your traffic.
 
-The **p-value** is the statistic that ties α to your data. The repo's canonical, plain-language definition — and the crucial point that it is *not* "the probability the result happened by chance" in the loose sense people usually mean — lives in [Metrics, module 03](../metrics/03-acting-on-data.md#4-statistical-significance--without-the-jargon). Read it there; this module builds on it rather than restating it.
+**Minimum detectable effect (MDE).** A property of the test design: the smallest true effect the test will detect with the power you chose, given the baseline rate, α, and the sample you can collect. It isn't something you pick — it falls out of the sample size. Smaller MDE means a larger sample; recall from module 01 that sample size scales with roughly the inverse square of the effect.
+
+The two are easy to blur because sample-size calculators ask for a "minimum detectable effect" as an input. What you type there should be the smallest effect worth acting on; the calculator then tells you the sample needed to make the test's MDE that small. **The test is only fit for the decision if its MDE is at or below the smallest effect worth acting on.** If it's above, a real, worthwhile improvement can easily come back "not significant."
+
+A short example. A sign-up step converts at 30%. The team decides a lift of 2 percentage points (to 32%) would be worth shipping. Over a two-week test they can get about 2,600 users per arm. At α = 0.05 and 80% power, that sample has an MDE of about 3.6 points — so a genuine 2-point improvement would reach significance only about 35% of the time. Detecting 2 points with 80% power needs roughly 8,200 users per arm, or a bit over six weeks at that traffic. The honest options are to run longer, find a more sensitive metric closer to the change, or accept that this test can't settle the question and decide on other evidence (module 01 and module 03). What isn't honest is quietly raising the "worthwhile" bar to 3.6 points so the test looks adequately powered.
+
+The **p-value** is the statistic that ties α to your data. The repo's canonical, plain-language definition — and the crucial point that it is *not* "the probability the result happened by chance" in the loose sense people usually mean — lives in [Metrics, module 03](../metrics/03-acting-on-data.md#understanding-statistical-significance). Read it there; this module builds on it rather than restating it.
 
 One more definition worth stating correctly, because it's misread constantly: a **95% confidence interval** does *not* mean there's a 95% probability the true effect lies inside it. The true effect is a fixed number, not a random one — it's either in the interval or it isn't. The correct reading is procedural: if you repeated the whole experiment many times, about 95% of the intervals you'd construct would contain the true value. The interval measures the precision of your estimate, and module 03 leans on it heavily.
 
@@ -107,7 +113,7 @@ Fill this out **before** you write any experiment code. Writing it is what force
 
 **Hypothesis:**
 If we [change], then [primary metric] will [direction] by at least
-[MDE], because [mechanism].
+[smallest effect worth acting on], because [mechanism].
 
 **Primary metric:** [The one number the decision hangs on. Baseline value?]
 
@@ -117,8 +123,14 @@ unsubscribes, refunds, ...]
 **Statistics (set now, not later):**
 - Significance level (α): [usually 0.05]
 - Power: [usually 0.80]
-- Minimum detectable effect: [smallest lift worth acting on]
-- Required sample size per arm: [from a calculator]
+- Smallest effect worth acting on: [the lift that would justify
+  shipping — a product judgment, set before looking at traffic]
+- Required sample size per arm: [from a calculator, entering the
+  smallest effect worth acting on]
+- Available sample per arm by the stop date: [from real traffic]
+- MDE at the available sample: [if larger than the smallest effect
+  worth acting on, this test can't settle the decision — run longer,
+  change the metric, or decide on other evidence]
 - Planned stop date / sample: [the point we analyze — and we look ONCE]
 
 **Assignment:** [How users are randomized; stable per user? SRM check planned?]
@@ -140,7 +152,9 @@ The value isn't the document — it's that filling it in forces every decision t
 
 **Stopping the test the moment it looks significant.** Peeking. The result that looks significant early will often regress; you're harvesting noise. Set the stop point in advance and honor it, or use a method designed for continuous looks.
 
-**Reporting the one metric that moved out of twenty.** A ~64% chance of a false positive across twenty null metrics, presented as a discovery. Pre-commit to one primary; treat the rest as guardrails and exploratory leads.
+**Reporting the one metric that moved out of twenty.** A ~64% chance of at least one false positive across twenty null metrics, presented as a discovery. Pre-commit to one primary; treat the rest as guardrails and exploratory leads.
+
+**Treating the MDE as the effect you care about.** The smallest effect worth acting on comes from the decision; the MDE comes from your sample. Confusing them hides an underpowered test — "we powered it for our MDE" says nothing if the MDE is bigger than any improvement you could realistically hope for.
 
 **Misreading the confidence interval.** Treating "95% CI" as "95% probability the truth is in here." It's a statement about the procedure across many repetitions, not about this one interval. The distinction matters when you interpret a wide interval in module 03.
 
@@ -157,6 +171,8 @@ The value isn't the document — it's that filling it in forces every decision t
 2. Find a "significant" result someone on your team has cited. Ask two questions: was the metric pre-committed, and was the test analyzed once at a planned stop, or watched until it looked good? If either answer is no, how much should you trust the result?
 
 3. Compute the multiple-comparisons risk for your own dashboards. If a launch review looks at 10 metrics each at the 5% level, the chance of at least one false positive under no real effect is 1 − 0.95¹⁰ ≈ 0.40. Decide, in advance, which single metric would actually decide the call.
+
+4. For a test you're planning, write down the smallest effect worth acting on *before* you look at traffic. Then compute the MDE your real traffic gives you by the planned stop date. If the MDE is larger, write down which honest option you'll take: run longer, change the metric, or decide on other evidence.
 
 ---
 

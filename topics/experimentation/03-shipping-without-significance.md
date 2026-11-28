@@ -34,7 +34,7 @@ The significant/not-significant binary throws away most of what an experiment te
 
 Line the interval up against two reference points:
 
-- **Your minimum detectable effect / the threshold you'd act on.** Does the plausible range include effects big enough to matter, or is the whole interval below the level you'd care about?
+- **The smallest effect worth acting on — the threshold you set before the test.** Does the plausible range include effects big enough to matter, or is the whole interval below the level you'd care about?
 - **Zero, and the cost of being below it.** How much of the interval sits in "this makes things worse" territory, and how bad would that be?
 
 A change whose entire interval sits above your action threshold is a ship even if you want more precision. A change whose interval is mostly positive but dips slightly negative is a judgment call that depends on reversibility and cost. A change whose interval is a wide shrug around zero means the test was uninformative and the decision has to come from elsewhere. The verdict word ("significant") collapses all three into two buckets; the interval keeps them distinct.

@@ -157,7 +157,7 @@ Each track applies product sense with a different emphasis:
 ## Resources
 
 - [Inspired](https://www.svpg.com/books/inspired-how-to-create-tech-products-customers-love-2nd-edition/) — Marty Cagan. The canonical PM product sense book, essential for every product engineer.
-- [The Jobs-to-be-Done Handbook](https://www.goodreads.com/book/show/23472473-the-jobs-to-be-done-handbook) — Bob Moesta. The definitive guide to JTBD.
+- [The Jobs-to-be-Done Handbook](https://foundry.virginia.edu/books/the-jobs-to-be-done-handbook) — Chris Spiek and Bob Moesta. The definitive guide to JTBD.
 - [Lenny's product sense guide](https://www.lennysnewsletter.com/p/the-definitive-guide-to-mastering) — Practical framework for product sense interviews and day-to-day decisions.
 
 ---

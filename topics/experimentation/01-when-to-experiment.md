@@ -85,7 +85,9 @@ Before committing to an A/B test, walk this checklist. A "no" on any of the firs
 ## Should we run an experiment?
 
 1. Traffic: Can we reach the required sample size in <4 weeks?
-   (Put baseline + minimum detectable effect into a sample-size calculator.)
+   (Put the baseline and the smallest effect worth acting on into a
+   sample-size calculator — calculators call this input the minimum
+   detectable effect.)
    → No: use qualitative research or a cohort comparison instead.
 
 2. Isolation: Is the change self-contained — no spillover to users
@@ -124,7 +126,7 @@ If you clear all five, you have a candidate for a real experiment — proceed to
 
 ## Practice
 
-1. Take a change your team is currently planning to A/B test. Put the real baseline and a realistic minimum detectable effect into a sample-size calculator. How long would the test actually need to run at your current traffic? If the answer is more than four weeks, what would you do instead?
+1. Take a change your team is currently planning to A/B test. Put the real baseline and the smallest effect worth acting on into a sample-size calculator. How long would the test actually need to run at your current traffic? If the answer is more than four weeks, what would you do instead?
 
 2. For a recent decision your team made "because the data said so," ask: would a different result have led to a different action? If not, the experiment was decoration. Identify one upcoming decision where the answer is genuinely yes — that's where your experimentation budget belongs.
 

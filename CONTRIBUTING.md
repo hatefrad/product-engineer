@@ -18,6 +18,7 @@ This project is early, but contributions are welcome if they improve clarity, ac
 - Keep track content role-specific; use `topics/` for shared frameworks.
 - Preserve the existing module shape: context, concepts, practice, common mistakes, and next step. Case studies follow the source-fidelity method in [case-studies/README.md](case-studies/README.md); capstones follow the shared capstone structure (milestones, story bank mapping, done looks like).
 - Avoid adding resources without an annotation and a clear reason they belong.
+- Simulated cases, like the one in [Product Engineer Foundations](foundations/case/), label every page of evidence as simulated, state the unit behind every figure, and stay out of `case-studies/` so that folder keeps its sourcing rule. If a case reveals results, put them on a separate page that is linked only after the learner records a prediction.
 
 ## Before Opening a PR
 

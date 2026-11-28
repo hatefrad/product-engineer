@@ -24,6 +24,5 @@ jobs:
           args: --config lychee.toml --verbose './**/*.md'
           fail: true
         env:
-          # Authenticates github.com link checks so self-references resolve
-          # while the repo is private, and avoids API rate limits after.
+          # Authenticates github.com link checks to avoid API rate limits.
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

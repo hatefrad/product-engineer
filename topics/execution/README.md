@@ -4,7 +4,7 @@
 
 Execution for product engineers isn't just about delivering reliably — it's about making good decisions under pressure: what to scope, what to cut, when to ship something imperfect, and how to keep moving when the situation changes mid-sprint.
 
-This topic covers the execution practices that distinguish product engineers from pure delivery machines: scoping as a product decision, shipping iteratively, and making calls when you don't have all the information.
+This topic covers the execution practices that distinguish product engineers from pure delivery machines: scoping as a product decision, shipping iteratively, making calls when you don't have all the information, and checking that a flow holds up when users leave the happy path.
 
 ## Modules
 
@@ -13,6 +13,7 @@ This topic covers the execution practices that distinguish product engineers fro
 | 01 | [How to Scope a Project](01-scoping.md) | 25 min |
 | 02 | [How to Ship Iteratively](02-iterative-shipping.md) | 25 min |
 | 03 | [How to Make Decisions Under Pressure](03-decisions-under-pressure.md) | 25 min |
+| 04 | [How to Evaluate a Flow Before Release](04-evaluating-a-flow-before-release.md) | 25 min |
 
 ## In the Tracks
 

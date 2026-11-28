@@ -88,6 +88,8 @@ An A/B test (also called a randomized controlled experiment) is the most reliabl
 
 6. **Analyze one metric.** Looking at twenty metrics and reporting the one that moved is p-hacking. You pre-committed to one metric. Report that one, then look at secondary metrics for context.
 
+<a id="understanding-statistical-significance" name="understanding-statistical-significance"></a>
+
 ### 4. Statistical Significance — Without the Jargon
 
 Statistical significance answers one question: "if there were actually no difference between the two groups, how likely is it that we'd see a difference this large by chance?"
@@ -98,7 +100,7 @@ A p-value of 0.05 means the answer to that question is 5% — if there were no r
 - Statistical significance tells you whether the result is probably real. It doesn't tell you whether it matters.
 - A result can be statistically significant and practically meaningless (a 0.1% improvement in activation is real but may not be worth acting on).
 - A result can be practically important but statistically uncertain (a 15% improvement in a small cohort might be real but you can't be sure yet).
-- The minimum detectable effect — the smallest improvement you care about — should be set before the experiment, not after.
+- The smallest improvement worth acting on should be set before the experiment, not after — and the test needs enough traffic to detect an effect that small. That detectable size, the minimum detectable effect, is a property of the test, not a goal; [Experimentation, module 02](../experimentation/02-designing-valid-tests.md) covers the difference.
 
 **A practical rule:** if you don't have the traffic to reach significance on a meaningful effect size within 4 weeks, A/B testing probably isn't the right tool. Use qualitative methods — user interviews, session recordings — to understand the direction, then make a decision.
 

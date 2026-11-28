@@ -126,7 +126,7 @@ Two minutes. It catches most of what makes writing hard to read.
 
 ## Resources
 
-- [The Elements of Style](https://www.gutenberg.org/ebooks/37134) — William Strunk Jr. Free (public domain). The original short edition. "Omit needless words" and the rules on concision and structure are the foundation of everything in this module, and it can be read in an afternoon.
+- [The Elements of Style](https://www.cs.toronto.edu/~yuana/elements-style/style.html) — William Strunk Jr. Free (public domain). The original short edition. "Omit needless words" and the rules on concision and structure are the foundation of everything in this module, and it can be read in an afternoon.
 - [Putting Ideas Into Words](https://www.paulgraham.com/words.html) — Paul Graham. A short essay on writing as a thinking tool — why the act of writing reveals that you understood an idea less well than you thought, and why that's the point rather than a failure.
 - [Technical Writing Courses](https://developers.google.com/tech-writing) — Google. Free, self-paced courses built specifically for engineers who write. Practical, exercise-driven, and aimed squarely at the audience and problems this module describes.
 - [Politics and the English Language](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/) — George Orwell. The classic essay on how vague language and vague thought reinforce each other. Orwell's six rules for clear writing are as usable today as in 1946.

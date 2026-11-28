@@ -3,33 +3,47 @@
 <p style="display: flex; gap: 10px;">
   <a href="https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml"><img src="https://github.com/hatefrad/product-engineer/actions/workflows/link-check.yml/badge.svg" alt="Link Check"></a>
   <a href="https://github.com/hatefrad/product-engineer/actions/workflows/deploy.yml"><img src="https://github.com/hatefrad/product-engineer/actions/workflows/deploy.yml/badge.svg" alt="Deploy"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
+  <a href="https://github.com/hatefrad/product-engineer/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg" alt="License: CC BY 4.0"></a>
 </p>
 
 A collection of learning paths for self-directed engineers, technical PMs, and engineering managers who want to develop product engineering skills — owning outcomes, not just outputs, and shaping what gets built, not just how.
 
-Each track is a transition journey. Pick the one that matches where you're coming from.
+If you're an engineer on a product team, start with **Product Engineer Foundations**. If your role already matches one of the tracks, go straight to that track.
 
 ---
 
-## Not Sure Which Track?
+## Start Here: Product Engineer Foundations
+
+[**Product Engineer Foundations**](foundations/) is for software engineers who can already ship features and want to learn the rest of the job: finding a problem worth solving, choosing what to try, shipping it so you learn something, and judging the result. Your title doesn't matter.
+
+It's six short units, about 10 hours in total. Each one ends in a small artifact: a problem brief, a metric definition, a decision memo, an annotated flow with scope cuts, a rollout plan, and a post-launch decision note. One simulated case runs through all six units, with staged evidence, a worked submission, and a rubric, so you can complete and assess it alone. Or apply the same units to a real feature at work.
+
+**[Start the Foundations path →](foundations/)**
+
+---
+
+## Not Sure Which Path?
 
 ```
-Are you an IC or a manager?
-├── Manager → Engineering Manager track
-└── IC → Are you at an early-stage startup without a dedicated PM?
-    ├── Yes → Founding Engineer track
-    └── No → Is your background primarily engineering, product, or design?
-        ├── Engineering → Staff Engineer track
-        ├── Product management → Technical PM track
-        └── Design → Designer track
+Do you manage the team?
+├── Yes → Engineering Manager track
+└── No → Is your background mainly product management or design?
+    ├── Product management → Technical PM track
+    ├── Design → Designer track
+    └── Engineering → Does your work already span multiple teams?
+        ├── Yes → Staff Engineer track
+        └── No → Are you at an early-stage startup without a dedicated PM?
+            ├── Yes → Founding Engineer track
+            └── No → Product Engineer Foundations (any title)
 ```
 
-If you're between two tracks, read both READMEs and pick the one whose "Where you are" column matches most closely.
+Foundations works as a first project for any of these paths, because it teaches the core loop once on a supplied case. It's the default for any engineer on a product team whose role doesn't match a track. If you're between two tracks, read both READMEs and pick the one whose "Where you are" column matches most closely.
 
 ---
 
 ## Tracks
+
+Role-specific transition journeys. Each assumes you're changing how you work in a particular seat.
 
 | Track | You are... | The transition |
 |-------|-----------|----------------|
@@ -98,6 +112,8 @@ See [templates/README.md](templates/README.md) for what each one is for and wher
 
 ## How to Use This
 
+[Product Engineer Foundations](foundations/) is the self-contained starting path: six units, one simulated case, and a rubric. The role-specific tracks go deeper.
+
 Each track has a syllabus (`README.md`) that explains who it's for, what the transition looks like, and the phases of the journey. Every track includes:
 
 - **Transition timeline** — phase-by-phase roadmap with observable milestones and danger signs
@@ -132,4 +148,4 @@ Contributions are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) for the
 
 ## License
 
-This project is available under the [CC BY 4.0 License](LICENSE).
+This project is available under the [CC BY 4.0 License](https://github.com/hatefrad/product-engineer/blob/main/LICENSE).

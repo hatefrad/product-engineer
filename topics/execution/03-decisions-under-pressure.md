@@ -213,4 +213,4 @@ In practice:
 
 ## What's Next
 
-The Execution trilogy is complete: **scope** → **ship iteratively** → **decide under pressure**. The next topic to explore is [Product Strategy](../product-strategy/) — how to connect the execution work you're doing to the larger direction the product is heading, and how to develop opinions about that direction as a product engineer.
+**Scope** → **ship iteratively** → **decide under pressure**. One practical module remains: [How to Evaluate a Flow Before Release](04-evaluating-a-flow-before-release.md), on walking a flow's failure states and letting their severity shape what you ship. After that, the next topic to explore is [Product Strategy](../product-strategy/) — how to connect the execution work you're doing to the larger direction the product is heading, and how to develop opinions about that direction as a product engineer.
