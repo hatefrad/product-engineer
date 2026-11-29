@@ -8,6 +8,8 @@
 
 **Where to start:** read the [case overview](case/), then begin [Unit 1: Find the problem](01-find-the-problem.md). Plan on about 10 hours over two or three weeks.
 
+**Start the exercises locally:** run `npx prodengineer` in the directory where you want your workbook. Open the first Markdown file in `product-engineering-workbook/` to begin.
+
 ---
 
 ## Two ways to do it

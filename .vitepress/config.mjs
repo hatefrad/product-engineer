@@ -6,7 +6,7 @@ export default defineConfig({
   description: "A collection of learning paths for self-directed engineers.",
   base: '/product-engineer/',
   ignoreDeadLinks: true, // Useful for the initial setup in case some markdown links are broken
-  srcExclude: ['docs/plans/**'],
+  srcExclude: ['docs/plans/**', 'product-engineering-workbook/**'],
   // Every README.md is served as its folder's index page, so directory links
   // like `tracks/staff-engineer/` resolve on the site the same way they do on
   // GitHub. Links that name README.md explicitly are rewritten to match by
