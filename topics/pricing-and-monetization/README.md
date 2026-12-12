@@ -28,7 +28,12 @@ Pricing decisions land on engineers in every track: the systems that enforce the
 | [Designer](../../tracks/designer/) | Phase 3 — the upgrade and paywall surfaces you own are where pricing meets the experience |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 4 — monetization is a business-strategy conversation you are expected to hold your own in |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Product Strategy](../product-strategy/) — pricing is one of the highest-leverage strategic choices a product makes; the strategy tells you who you're for and what you win on, and price has to match
 - [Metrics](../metrics/) — how you tell whether a pricing change actually worked without fooling yourself
+- [Launch & Go-to-Market](../launch-and-go-to-market/) — module 02 covers moving existing customers through a plan or price change

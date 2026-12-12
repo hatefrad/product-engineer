@@ -28,6 +28,12 @@ Strategy literacy is a leverage multiplier: an engineer who can read the strateg
 | [Designer](../../tracks/designer/) | Phase 3 — owning a surface means connecting its design to the strategy it serves |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 4 — participating in executive strategy conversations requires fluency here |
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 3: Choose a bet](../../foundations/03-choose-a-bet.md) — module 03 is the core reading
+
 ## Related Topics
 
 - [Product Sense](../product-sense/) — depth on individual decisions; strategy is the layer above

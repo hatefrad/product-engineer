@@ -8,7 +8,7 @@
 
 **Where to start:** read the [case overview](case/), then begin [Unit 1: Find the problem](01-find-the-problem.md). Plan on about 10 hours over two or three weeks.
 
-**Start the exercises locally:** run `npx prodengineer` in the directory where you want your workbook. Open the first Markdown file in `product-engineering-workbook/` to begin.
+**Optional workbook:** to do the exercises in local files instead of your own notes, run `npx prodengineer` in the directory where you want them, then open the first Markdown file in `product-engineering-workbook/`.
 
 ---
 
@@ -33,6 +33,16 @@ Doing the case first and then repeating the units at work is the strongest route
 | [5. Ship and observe](05-ship-and-observe.md) | How should this change reach users, and what would justify pausing it? | [Designing Valid Tests](../topics/experimentation/02-designing-valid-tests.md) | A rollout and instrumentation plan with a stop condition |
 | [6. Make the post-launch call](06-make-the-post-launch-call.md) | Should the team keep, revise, roll back, or investigate the change? | [Shipping Without Significance](../topics/experimentation/03-shipping-without-significance.md) | A decision note explaining the result, remaining uncertainty, and next action |
 
+### The AI module (optional): Units 7–9
+
+Three more units repeat the loop for a feature built on a model, on a new request at Teamloft: add AI summaries to long discussion threads. Plan on about 5 more hours. They teach AI engineering as part of product engineering: deciding whether a model belongs, building the feature so its rules are enforced in code, setting a quality bar, and owning it after launch. You don't need your Unit 1–6 outputs to do them. The workbook from `npx prodengineer` includes a worksheet for each.
+
+| Unit | Decision you make | Core reading | Output |
+|------|-------------------|--------------|--------|
+| [7. Decide whether a model belongs](07-decide-whether-a-model-belongs.md) | Does this request call for a model at all, and if so, for which task and with how much freedom? | [When a Feature Should Use a Model](../topics/building-ai-features/01-when-a-feature-should-use-a-model.md) | A model-fit brief that compares the model with simpler options |
+| [8. Build it and set the bar](08-build-it-and-set-the-bar.md) | How should it be built, how good does it have to be, and what does the reader see when it isn't? | [How a Model-Backed Feature Is Built](../topics/building-ai-features/04-how-a-model-backed-feature-is-built.md) and [Evaluating Quality](../topics/building-ai-features/02-evaluating-quality.md) | A build and quality plan with a limit for each kind of error |
+| [9. Run it and make the call](09-run-it-and-make-the-call.md) | Four weeks in, should the feature be kept, changed, replaced with something simpler, or removed? | [After Launch: Adoption, Trust, and Cost](../topics/building-ai-features/05-after-launch.md) | A decision note covering adoption, reported problems, cost, and the outcome against control |
+
 Each unit names the sections of its core reading to read, the question to read them with, and how they help with the assignment. The readings are lessons already in this repo, so nothing requires payment or an account. Optional readings are marked as optional.
 
 ---
@@ -45,11 +55,13 @@ You get evidence in the order you would at work:
 2. **[Design and delivery](case/stage-2-design-and-delivery.md)** for Units 2–5: event definitions, the current dashboard, constraints and estimates, the current flow with its failure states, and release tooling.
 3. **Rollout results** for Unit 6. This page is linked only from Unit 6, after the step where you write down your prediction. Don't look for it early. The prediction is part of what you're practicing.
 
+The AI module works the same way: **[The summary request](case/stage-4-the-summary-request.md)** for Units 7 and 8, then **summary results** for Unit 9, linked only from Unit 9 after your prediction.
+
 ---
 
 ## Checking your work
 
-Each unit ends with a *Check your work* list tied to one row of the [rubric](rubric.md). The rubric scores five things across the six outputs:
+Each unit has a *Check your work* list tied to the [rubric](rubric.md). The rubric scores five things across the six outputs (the AI module has three criteria of its own):
 
 - use of evidence
 - metric correctness
@@ -57,16 +69,19 @@ Each unit ends with a *Check your work* list tied to one row of the [rubric](rub
 - usability
 - interpretation of results
 
-It credits defensible alternative decisions explicitly, so you're not marked down for disagreeing with the [worked submission](worked-submission.md). Read the worked submission only after you've finished Unit 6.
+It credits defensible alternative decisions explicitly, so you're not marked down for disagreeing with the [worked submission](worked-submission.md). Read the worked submission only after you've finished Unit 6, and save its AI module section until you've finished Unit 9.
 
 ---
 
 ## After Foundations
 
-You'll have done the core loop of product engineering once, end to end. Where you go next depends on your role. See [Not Sure Which Path?](../#not-sure-which-path) on the home page, or go straight to a track:
+You'll have done the core loop of product engineering once, end to end. Where you go next depends on your role:
 
+- You're staying in your seat as an engineer on a product team → follow the [transition timeline](transition-timeline.md), which turns the loop into how you work over the next several months, and start a [story bank](story-bank.md) for promotion cases and interviews
 - Your work spans multiple teams → [Staff Engineer](../tracks/staff-engineer/)
 - You're at an early-stage startup without a dedicated PM → [Founding Engineer](../tracks/founding-engineer/)
 - You manage the team → [Engineering Manager](../tracks/engineering-manager/)
 
-To go deeper on one skill, each unit's core reading belongs to a [topic](../#topics) with two or three related lessons. For wider reading, see the annotated [books](../resources/books.md), [talks](../resources/talks.md), and [papers](../resources/papers.md).
+If none of these fits, see [Choose Your Path](../#choose-your-path) on the home page.
+
+To go deeper on one skill, follow each unit's core reading back to its [topic](../topics/), which has related lessons. For wider reading, see the annotated [books](../resources/books.md), [talks](../resources/talks.md), and [papers](../resources/papers.md).

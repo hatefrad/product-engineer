@@ -28,7 +28,16 @@ Experimentation is how a product opinion earns the right to be called evidence �
 | [Designer](../../tracks/designer/) | Phase 3 — proving a design decision changed user behavior, not just that it shipped |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 3 — set the evidence bar for the team and resist being fooled by underpowered results |
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 5: Ship and observe](../../foundations/05-ship-and-observe.md) — module 02 is the core reading; module 01 is optional
+- [Unit 6: Make the post-launch call](../../foundations/06-make-the-post-launch-call.md) — module 03 is the core reading
+- [Unit 9: Run it and make the call](../../foundations/09-run-it-and-make-the-call.md) — module 03 is optional reading
+
 ## Related Topics
 
 - [Metrics](../metrics/) — experimentation tests whether a change moved the metric; metrics defines and instruments the metric in the first place
 - [User Research](../user-research/) — when you can't run a valid quantitative test, qualitative research is how you learn the direction
+- [Launch & Go-to-Market](../launch-and-go-to-market/) — a rollout plan tests the change; a launch makes sure people know about it and can adopt it

@@ -1,17 +1,35 @@
 {
   "name": "prodengineer",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Create an editable Product Engineer Foundations workbook.",
+  "keywords": [
+    "product-engineering",
+    "product-engineer",
+    "workbook",
+    "learning-path",
+    "curriculum"
+  ],
+  "homepage": "https://hatefrad.github.io/product-engineer/foundations/",
+  "bugs": "https://github.com/hatefrad/product-engineer/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hatefrad/product-engineer.git"
+  },
+  "author": "Hatef Rad",
   "scripts": {
     "docs:dev": "vitepress dev",
     "docs:build": "vitepress build",
-    "docs:preview": "vitepress preview"
+    "docs:preview": "vitepress preview",
+    "test": "node --test"
   },
   "devDependencies": {
     "vitepress": "^1.6.4"
   },
   "bin": {
     "prodengineer": "bin/prodengineer.mjs"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "license": "CC-BY-4.0",
   "files": [

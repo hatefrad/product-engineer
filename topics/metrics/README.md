@@ -26,8 +26,16 @@ Outcome ownership requires owning the numbers in every track: technical investme
 | [Designer](../../tracks/designer/) | Phase 3 — instrument your design decisions and own the number, not just the comps |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 3 — define success before launch, own the post-launch review |
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 2: Define success](../../foundations/02-define-success.md) — module 01 is the core reading; module 02 is optional
+- [Unit 6: Make the post-launch call](../../foundations/06-make-the-post-launch-call.md) — module 03 is optional
+
 ## Related Topics
 
 - [Experimentation](../experimentation/) — metrics defines and instruments the number; experimentation tests whether your change actually moved it
 - [User Research](../user-research/) — research tells you what to measure; metrics tell you whether you solved it
 - [Product Sense](../product-sense/) — step 7 of the product sense framework is defining success metrics
+- [Growth & Lifecycle](../growth-and-lifecycle/) — activation and retention are the metrics most products end up owning; that topic covers how to move them

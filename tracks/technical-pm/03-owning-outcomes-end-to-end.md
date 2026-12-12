@@ -164,4 +164,4 @@ This is the habit that catches things before they become three-month blind spots
 
 ## What's Next
 
-You've now completed the Technical PM track: shipping prototypes that test assumptions before the sprint, earning technical peer status through specific behaviors, and closing the loop on product outcomes. The shared topics — [Metrics](../../topics/metrics/README.md), [Execution](../../topics/execution/README.md), and [Product Sense](../../topics/product-sense/README.md) — are where the frameworks behind these behaviors live. Start with Metrics if you haven't already; it's the foundation for everything in this module.
+You've now completed the three modules of the Technical PM track: shipping prototypes that test assumptions before the sprint, earning technical peer status through specific behaviors, and closing the loop on product outcomes. What's left is in [How This Track Works](README.md#how-this-track-works): read the supporting topics in the order given there, keep your [story bank](story-bank/template.md) up to date, and finish with the [capstone](capstone.md), which applies all three modules to one project.

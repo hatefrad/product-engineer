@@ -117,9 +117,36 @@ The guide is a fallback, not a script. Follow the conversation. The best insight
 
 **Look for the pattern in the problems, not the solutions.** Five users might request five different features. If all five are describing the same underlying workflow breakdown, that's the finding — not the five different features.
 
+### The Interview Debrief
+
+Fill this in within ten minutes of the interview ending. The [discussion guide](#your-first-interview-a-starter-guide) below covers what to ask; this covers what to keep.
+
+```
+## Interview Debrief: [participant or code] — [date]
+
+**Who they are:** [role, context, how they were recruited]
+**What I was trying to learn:**
+
+**The three most interesting things I heard** (their words):
+1. "..."
+2.
+3.
+
+**The last time they did it:** [what happened, step by step]
+**Workarounds:** [what they built or do by hand, how often, for how long]
+**Requests, and the problem behind each:** [request → what it would let them do]
+**Surprises:**
+**Speculation, not evidence:** ["I probably would..."]
+
+**Heard in earlier interviews too:** [theme, and the count so far]
+**My share of the talking:** [roughly %]. Did I pitch or explain the product? [yes / no]
+**Follow up:** [the person they suggested, a question for the next interview]
+```
+
+
 ---
 
-## Your First Interview — A Starter Guide
+## Your First Interview: A Starter Guide
 
 If you've never done this before, here's a complete discussion guide you can use immediately. Adapt it to your product area.
 

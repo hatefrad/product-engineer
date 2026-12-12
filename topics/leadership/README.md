@@ -26,9 +26,14 @@ Technical depth without influence is a ceiling, and every track hits it: early-s
 | [Designer](../../tracks/designer/) | Phases 2–3 — earning influence over the build and the outcome without owning the roadmap |
 | [Engineering Manager](../../tracks/engineering-manager/) | All phases — the best EMs lead through influence more than mandate |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Product Strategy](../product-strategy/) — strategy literacy gives you something worth influencing toward
 - [Execution](../execution/) — influence is worthless without delivery; the two reinforce each other
 - [Metrics](../metrics/) — data fluency is one of the most reliable foundations for credibility
 - [Writing for Product](../writing-for-product/) — influence travels through documents; the one-pager, PRFAQ, and decision doc are how ideas get heard without authority
+- [Working with Sales, Support & Success](../working-with-customer-teams/) — influence applied to the teams closest to customers

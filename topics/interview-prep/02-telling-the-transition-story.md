@@ -71,6 +71,39 @@ That's all three failure modes at once: a feature list ("rebuilt… added… ref
 
 Same project, opposite signal. One decision anchors it, the team and the constraint are visible, and it ends on an outcome and what it taught. That is a transition story.
 
+## In Practice
+
+### The Two-Minute Story
+
+Fill this in from one story-bank entry, for one question. Then put it away and tell the story out loud.
+
+```
+## Two-Minute Story: [story-bank entry] — for the question "[prompt]"
+
+**Situation and task** (two or three sentences):
+**The one decision that was mine:**
+**Why, and what I chose against:**
+**Who else acted, and the constraint or misstep:**
+**Outcome:** [a number against its baseline, or the honest null and what it changed]
+**What it led to next:**
+**What I do differently now:**
+
+**After recording**
+- [ ] One decision anchors it, not a list of features
+- [ ] A teammate or a constraint is named
+- [ ] It ends on an outcome, not on "we shipped"
+- [ ] The learning is said out loud
+- [ ] Under two minutes: [time]
+```
+
+## Practice
+
+1. Pick one story-bank entry and tell it out loud in two minutes, recorded. In the recording, find four things: the one decision that was yours, a named teammate or constraint, the outcome, with a number or a before-and-after if you have one, and the sentence about what you now do differently. Each one that's missing is a failure mode above, or a dropped Learning. Retell it until all four are there and you're still under two minutes.
+
+2. Answer two different prompts with the same entry: "tell me about a time you owned an outcome" and "tell me about a hard technical decision." What do you cut, and what do you keep, in each version?
+
+3. Find the entry where the result was a null or the project failed. Write its last two sentences: what the result was, and what it changed. If you can't write the second one, work out what the result changed before you tell the story to anyone.
+
 ## Resources
 
 - [Promotion Packets](https://lethain.com/promo-packets/) — Will Larson. The canonical write-up of the promotion-packet form — worth reading precisely because the interview narrative is its inverse, and seeing one sharpens the other.

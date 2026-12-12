@@ -66,6 +66,36 @@ Taste compounds, but only if you feed it. Study work you admire and articulate *
 
 Cheap production tempts teams to skip straight to building. Hold a gate before the build: is this the right problem, for the right users, and how will we know if we're wrong? The gate costs little and prevents the most expensive mistake available — building the wrong thing efficiently. The faster building gets, the more this gate is worth, because it's the only thing left imposing the discipline that build cost used to impose for free.
 
+### The Build Gate
+
+Write the first two parts before you generate anything, and the third after. If the first part is hard to fill in, that is the finding.
+
+```
+## Build Gate: [idea] — [date]
+
+**Should we build this?**
+- The problem, and who has it:
+- How we know it's real: [evidence]
+- How we'll know if we're wrong:
+- Decision: [go / not yet / no]
+
+**What good looks like** (written before generating)
+- It must:
+- It's disqualified if:
+- Done means:
+
+**Judging the output against that list**
+| Property | Met? | How I checked |
+|----------|------|---------------|
+|          |      |               |
+
+- Can I explain every part of it? [yes / which parts not]
+- Next to a plausible alternative, why is this one better?
+
+**Where the saved time went:** [more output / deciding and evaluating]
+```
+
+
 ---
 
 ## Common Mistakes

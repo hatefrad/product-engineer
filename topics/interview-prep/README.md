@@ -27,6 +27,10 @@ Interview prep is where every track cashes out. The story bank, the capstone, an
 | [Designer](../../tracks/designer/) | Phase 3 — showing you carried the work past the handoff |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 4 — telling the outcome-ownership story, not the delivery one |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Product Sense](../product-sense/) — module 01 runs its 7-step framework the way an interview would; practice the framework there first

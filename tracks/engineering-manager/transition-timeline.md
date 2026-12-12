@@ -2,7 +2,7 @@
 
 > You already have the authority. You already have the technical depth, the business context, the team trust, and the organizational standing to shape what gets built. The transition isn't about acquiring new capabilities — it's about reorienting the ones you have toward a different question: not "did we ship?" but "did what we shipped matter?"
 
-This is the most internal of the four transitions in this repo. It requires less skill acquisition and more habit change — which is, in many ways, harder.
+This is the most internal of the five role transitions in this repo. It requires less skill acquisition and more habit change — which is, in many ways, harder.
 
 ---
 

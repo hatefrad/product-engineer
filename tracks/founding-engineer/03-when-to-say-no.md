@@ -190,4 +190,4 @@ This does two things: it makes your nos visible and accountable, and it lets use
 
 ## What's Next
 
-You've now completed the founding engineer track: co-owning the product with the founder, structuring your intuition to make it reliable, and developing the judgment to say no. The shared topics — [Product Sense](../../topics/product-sense/README.md), [Metrics](../../topics/metrics/README.md), and [Execution](../../topics/execution/README.md) — are where the frameworks behind these behaviors live. If you haven't worked through them, start there.
+You've now completed the three modules of the founding engineer track: co-owning the product with the founder, structuring your intuition to make it reliable, and developing the judgment to say no. What's left is in [How This Track Works](README.md#how-this-track-works): read the supporting topics in the order given there, keep your [story bank](story-bank/template.md) up to date, and finish with the [capstone](capstone.md), which applies all three modules to one project.

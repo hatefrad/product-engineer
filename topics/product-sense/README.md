@@ -162,6 +162,13 @@ Each track applies product sense with a different emphasis:
 
 ---
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 3: Choose a bet](../../foundations/03-choose-a-bet.md) — Step 6: Prioritize is optional reading
+- [Unit 7: Decide whether a model belongs](../../foundations/07-decide-whether-a-model-belongs.md) — [Example 6](examples.md) is optional reading
+
 ## Related Topics
 
 - [Interview Prep](../interview-prep/) — module 01 runs this 7-step framework the way a product sense interview would

@@ -58,6 +58,54 @@ The point of a worked example is not the answer — it is the shape of the reaso
 
 Delivered out loud, that whole arc takes maybe fifteen focused minutes and lands three things the interviewer is scoring: I started with the user, I made a real decision and priced it, and I closed on how I'd know if I was wrong. Notice I never restated what "clarify" or "prioritize" *mean* — the framework is scaffolding you apply, not a definition you recite. In the room, the definitions should be invisible; only the reasoning shows.
 
+## In Practice
+
+### The Answer Outline
+
+Use this to prepare a practice prompt and to review the recording afterward. In the room you won't have it, and by then you shouldn't need it.
+
+```
+## Product Sense Answer: [prompt] — [date], [minutes taken]
+
+**Clarify:** the question I'm answering is [ ]. I'm assuming [constraint], because [ ].
+**Segment:** [the options]. I pick [segment], because [ ].
+**Empathize:** when [situation], they want [ ], so they can [ ]. Today they [current journey or workaround].
+**Problem:** [segment] can't [ ] because [ ], which costs them [ ]. (No solution named.)
+
+**Options** (at least three, one with no new build):
+| Option | Rough effort | Technical risk |
+|--------|--------------|----------------|
+|        |              |                |
+
+**Recommendation:** [option], because [ ]. Not [the obvious option], because [ ].
+**Success:** I'd count [behavior], from a baseline of [ ]. I'd be wrong if [ ].
+
+**On playback**
+- Minute I first named a user: [ ]. Minute I first mentioned implementation: [ ].
+- Did I state my assumptions, or wait for the interviewer to supply them?
+- When a constraint changed, did I rework the plan out loud?
+```
+
+## Common Mistakes
+
+**Outsourcing the assumptions.** Asking the interviewer a string of clarifying questions and waiting for the answers. Most come back as "what do you think?" State the assumption yourself, say why you chose it, and move on. Ask only when the answer would change your direction.
+
+**Brainstorming a single option.** Arriving at Prioritize with one idea, usually the one in the prompt, leaves nothing to weigh, so the recommendation is a formality. Put at least three options on the board, including one that needs no new build.
+
+**Leaving out the price.** Recommending an option without a rough effort and risk estimate gives away the one part of the answer the engineer's round expects you to own. A range is enough: "a couple of weeks," "most of a quarter."
+
+**Naming a metric nobody could check.** "Engagement" or "user satisfaction" is not a success metric. Name the behavior you'd count, the baseline it starts from, and the result that would tell you the idea was wrong.
+
+**Treating a new constraint as an attack.** When the interviewer says "what if you only had two weeks?" they are handing you new information, not disputing your answer. Rework the recommendation under the new constraint out loud. Defending the original plan shows you can't replan.
+
+## Practice
+
+1. Pick a product you use every day and write yourself a prompt of the form "should this product build that feature?" Set a 30-minute timer, answer out loud, and record it. On playback, note the minute you first mention an implementation detail and the minute you first name a user. If the implementation detail comes first, run the prompt again.
+
+2. Rerun the worked answer's prompt with a different primary segment: the solo engineer, or the larger org. Carry it through Prioritize and Define Success. How far does the recommendation move, and what does that tell you about how much the segment choice decides?
+
+3. Take a feature your team shipped in the last six months and treat the original proposal as the prompt. Work through it without looking at what was built, then compare your recommendation and success metric with what actually happened. Where they differ, which had the better reasoning?
+
 ## Resources
 
 - [Product Sense](https://www.svpg.com/product-sense/) — Marty Cagan, SVPG. A short, canonical statement of what product sense actually is and how it's built — the durable version of what the round is testing.

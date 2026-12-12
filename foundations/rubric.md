@@ -6,7 +6,7 @@ Use this rubric to assess your six Foundations outputs, on your own or with a re
 
 Score each criterion **0**, **1**, or **2**, using the units listed for it. Ten points are possible.
 
-- **8–10, with no 0:** you've demonstrated the workflow. Move on to a [track](../#tracks), or run Foundations again on a real feature at work.
+- **8–10, with no 0:** you've demonstrated the workflow. Move on to a [track](../#choose-your-path), or run Foundations again on a real feature at work.
 - **5–7, or any 0:** redo the units behind your lowest criterion before moving on. It's usually one habit, and fixing it once fixes it everywhere.
 - **Below 5:** go back to the core readings for the units where you scored 0, then redo those units.
 
@@ -56,3 +56,31 @@ Several conclusions in this case are defensible. Each of the following earns ful
    - If yes, it's a judgment difference. Keep your score.
    - If you hadn't noticed that evidence, it's a reasoning gap. Lower your score for that criterion and note the habit to fix.
 5. **Check the arithmetic independently.** Recompute the Unit 2 baseline and the Unit 6 rates from the counts. A correct conclusion built on a wrong denominator still scores 1 on metric correctness.
+
+---
+
+## The AI module (Units 7–9)
+
+Units 7–9 are optional and scored separately, so the ten points above still describe the core path. Score each criterion **0**, **1**, or **2**. Six points are possible. **5–6 with no 0** means you've demonstrated the workflow for a model-backed feature.
+
+| Criterion | Units | 0: Not yet | 1: Developing | 2: Full credit |
+|-----------|-------|------------|---------------|----------------|
+| **Model fit** | 7 | The brief starts from the model, or compares no option without one. | The task and a baseline are stated, but the groups who have the task are mixed up (members, first views, threads), or the simpler option is a straw man. | The task is stated without the model. The brief sizes both groups in the right units, gives a baseline, sorts the inputs, compares a real no-model option, says how a reader checks a line and what the worst error costs, and names what would change the recommendation. |
+| **Quality bar** | 8 | One overall accuracy figure, or rules that exist only in the instructions. | Errors are sorted by kind, but all share one limit, or the scope isn't justified with counts, or the hidden-message rule is left to the model. | Each kind of error has a cost and its own limit. Rules are enforced in code where they can be. The scope is narrowed with arithmetic from the breakdowns before any limit is relaxed. The weakest point is named and has a signal. Every state has a way forward. The model version is pinned. A dated prediction is recorded. |
+| **Operating judgment** | 9 | Requests are reported as success, or an outcome is claimed that the evidence doesn't support. | Adoption and cost are computed, but a change in reported problems is left unexplained, or causal and descriptive evidence are mixed. | Outcomes are counted over summaries seen. Repeat use is read as a curve. Any change in reported problems is investigated with the evidence available, and the note states what each comparison can and can't show. Monitoring and release controls are assessed. The outcome interval is read correctly, for the change it measures. The decision is specific and dated, with a rejected alternative and what would reverse it. |
+
+**Quick checks**
+
+- **Unit 7:** Does the brief say which group makes 92% of long-thread first views? Is there an option with no model in the comparison?
+- **Unit 8:** Where is "never show a hidden message" enforced? What's the error rate on English threads alone (20 of 132)?
+- **Unit 9:** Did you compute reports per 100 summaries seen for each half of the period yourself? Does the note say which claim the randomized comparison supports?
+
+**Credit for alternative decisions**
+
+**Unit 7: recommending no model this cycle** (for example P and Q). Full credit if the brief says what Q needs from thread authors, uses the pin rate (14 of 150) as a rough guide to how often they'd do it, with its limits, and states what result would bring the model option back.
+
+**Unit 8: choosing Small.** Full credit if the plan faces its 27 missed and 16 stale decisions out of 150, says why the faster response is worth them for this task, and names the breakdowns by thread kind and language, which Stage 4 gives only for version 2, as something to run before launch.
+
+**Unit 8: including threads that aren't in English.** Full credit if the plan shows the error rate on those threads (9 of 18), accepts it with a stated reason, and gives those readers a stronger way to check.
+
+**Unit 9: other decisions.** Those criteria quote the results, so they're at the end of the [worked submission](worked-submission.md#alternative-unit-9-decisions-that-earn-full-credit). Read them only after you've written your Unit 9 note.

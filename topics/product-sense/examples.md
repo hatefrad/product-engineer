@@ -1,6 +1,6 @@
 # Product Sense — Worked Examples
 
-Five worked examples showing the 7-step framework applied across different roles and contexts — one through each track's lens.
+Six worked examples showing the 7-step framework applied across different roles and contexts — one through each track's lens, and one for a feature built on a model.
 
 *The examples below are illustrative composites, not verbatim accounts.*
 
@@ -330,3 +330,69 @@ Brand-new users struggle to set up their first habit because the empty home scre
 **Input metrics:** First-habit creation rate in session one (target: 70%); taps on a suggested habit vs. the blank form.
 **Failed outcome signal:** Creation rises but 48-hour survival doesn't — users accept a suggestion that doesn't fit their life.
 **Tradeoffs:** Suggested habits bias users toward common ones; we accept less personalization in v1 to remove the blank-slate wall.
+
+---
+
+## Example 6: A Model-Backed Feature — "Should we add an AI assistant that answers customer questions from our help docs?"
+
+**Context:** B2B invoicing product, 60-person company, support team of five. The CEO has seen a competitor's chatbot and asked for one. The request reaches the product engineer who would build it as "build a docs chatbot."
+
+### 1. Clarify
+
+**Question:** Should we build a model-backed assistant that answers customer questions, and if so, for which questions and with how much autonomy?
+**Constraints:** Two engineers for a quarter. Support answers within four hours today. Wrong answers about tax or payment settings can cost a customer money.
+**Good answer:** A build/narrow/defer decision, with the simplest option that would help and what evidence would change it.
+
+### 2. Segment
+
+- **Bookkeepers at customer companies** — daily users, ask precise questions about settings and exports
+- **Business owners** — occasional users, ask "why did this happen?" about a specific invoice or payment
+- **Support agents** — answer both, and already search the help docs to do it
+
+**Primary segment:** Bookkeepers (highest question volume, and their questions are the most often answerable from the docs)
+
+### 3. Empathize
+
+**Job-to-be-done:** When I hit something I don't know how to do, I want the right steps for my account right away, so I can finish the month's invoicing without waiting on a ticket.
+
+**Current journey:**
+1. Bookkeeper gets stuck on a setting or an export
+2. Searches the help center; the search matches on keywords and often returns the wrong article
+3. Opens a ticket and switches to other work
+4. Gets an answer hours later, usually a link to an article that existed all along
+5. Returns to the task, having lost the thread
+
+**Friction:** The answer exists but can't be found. The wait breaks the task.
+
+**Workaround:** Asking a colleague; keeping a personal document of links to help articles.
+
+### 4. Define the Problem
+
+Bookkeepers struggle to find the right help article at the moment they're stuck because help search matches keywords instead of questions, which means questions the docs already answer become tickets with a wait of up to four hours.
+
+**Evidence:** Read 200 recent tickets: 110 were answered with a link to an existing article. 50 needed account-specific data the docs don't hold. 40 were about tax or payment behavior, where agents check the account before answering.
+
+### 5. Brainstorm
+
+| Option | Description | Trade-off |
+|--------|-------------|-----------|
+| Chat assistant that answers anything | Model answers every question from docs and account data | Matches the request. Wrong answers on tax and payments are costly and hard for the customer to spot. |
+| Answer with sources, docs questions only | Model answers how-to questions, quotes the article, links to it; hands off everything else | Covers about half of tickets. Needs a reliable way to decline. |
+| Better search | Semantic search over help articles, shown where users get stuck | No generated text to be wrong. Users still read the article themselves. |
+| Suggested article for agents | Model proposes the article to the agent, who sends it | Speeds up replies. Customer still waits for a person. |
+| Defer | Fix the ten most-linked articles' titles so keyword search finds them | A few days' work. Helps only the top questions. |
+
+### 6. Prioritize
+
+**Recommended:** Better search first (option 3), shipped in two weeks, then answers with sources for docs questions only (option 2), with tax, payment, and account-specific questions handed to support.
+
+**Why:** Search addresses the stated problem (the answer exists and can't be found) without generating text that could misstate the article. It can still return the wrong article. Its query logs give real questions to build option 2's evaluation set from, once each has an expected answer. Answers with sources add speed where a mistake is cheap to check, because the article is one click away.
+
+**Ruled out:** Answer-anything assistant — 40 of the 200 sampled tickets are tax and payment questions, where a confident wrong answer could cost the customer money and be hard to catch in time. Agent-side suggestions — useful, but the customer's wait is the problem.
+
+### 7. Define Success
+
+**Primary success metric:** Share of help searches on docs-answerable questions that end with no ticket in the next 24 hours. Measure the baseline for two weeks before launch. The ticket sample can't supply it, because every question in it became a ticket. Target: halve the share that still leads to a ticket, within 60 days of launch.
+**Input metrics:** Searches that end in an article view and no ticket within an hour; for generated answers, share where the user opens the source, and share followed by a ticket anyway.
+**Failed outcome signal:** Usage climbs while the primary metric stays flat. Read the tickets opened after an answer was shown to find what was missing.
+**Tradeoffs:** Customers with tax and payment questions still wait for a person. The feature will look less impressive than the competitor's chatbot, and that was accepted to avoid wrong answers about money.

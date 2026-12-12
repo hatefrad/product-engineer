@@ -80,6 +80,34 @@ When it's time to get agreement, demonstrate the prototype before you circulate 
 
 Tools like Cursor, Claude Code, Replit, Bolt, Lovable, and Figma Make are among the current ways to produce these artifacts quickly. Which one you reach for matters far less than the discipline of reaching for a working artifact at all, early, before the intent has hardened into a document everyone has already signed off on.
 
+### The Prototype Brief
+
+Write the top half before you build and the bottom half after people have used the prototype. It takes ten minutes and keeps the prototype small.
+
+```
+## Prototype Brief: [idea] — [date]
+
+**Riskiest assumption:** [the one unknown that would waste the most work if it's wrong]
+**Kind of risk:** [experience or feasibility: prototype first / scope, sequencing, or commitment: write first]
+**The question this prototype answers:**
+
+**Built for real:** [the slice that tests the assumption]
+**Faked, stubbed, or hard-coded:** [everything else]
+**Time box:** [hours or days]
+**Who will use it, and when:**
+**What would tell us the idea doesn't work:** [decided before the walkthrough]
+
+**After the walkthrough**
+- What people did that we didn't expect:
+- Assumptions it proved wrong:
+- Edge cases it surfaced:
+- Disagreements it exposed:
+
+**What goes into the spec because of it:**
+**The prototype itself:** [discard / keep parts only after a deliberate production-readiness review]
+```
+
+
 ---
 
 ## Common Mistakes

@@ -32,7 +32,7 @@ To run this in six weeks, fold the modules into two sessions (01 alone, then 02 
 
 ## Case studies as shared sessions
 
-The three case studies — [Figma](case-studies/figma-multiplayer.md), [Stripe](case-studies/stripe-api-versioning.md), and [Slack](case-studies/slack-threads.md) — work especially well in a group because everyone preps the same material and then compares independent reasoning. Cover the published analysis, have each member run the seven framework steps from the front table alone, then compare in the session and see where you diverged. Run one in Week 7, or swap one in for any topic week. See [case-studies/README.md](case-studies/README.md) for the method.
+The four case studies — [Figma](case-studies/figma-multiplayer.md), [Stripe](case-studies/stripe-api-versioning.md), [Slack](case-studies/slack-threads.md), and [Google Wave](case-studies/google-wave.md) — work especially well in a group because everyone preps the same material and then compares independent reasoning. Cover the published analysis, have each member run the seven framework steps from the front table alone, then compare in the session and see where you diverged. Run one in Week 7, or swap one in for any topic week. See [case-studies/README.md](case-studies/README.md) for the method.
 
 ## The capstone as the closing artifact
 
@@ -50,7 +50,7 @@ Week 1 is always the track README and its transition timeline; Week 7 is a share
 | [Designer](tracks/designer/) | [01](tracks/designer/01-from-mockup-to-working-artifact.md) · [02](tracks/designer/02-earning-engineering-peer-status.md) · [03](tracks/designer/03-owning-outcomes-end-to-end.md) | [Prototyping with AI](topics/prototyping-with-ai/), [Execution](topics/execution/) → [System Design](topics/system-design/), [Metrics](topics/metrics/) | [Capstone](tracks/designer/capstone.md) |
 | [Engineering Manager](tracks/engineering-manager/) | [01](tracks/engineering-manager/01-the-pm-em-product-partnership.md) · [02](tracks/engineering-manager/02-building-product-thinking-into-your-team.md) · [03](tracks/engineering-manager/03-post-launch-accountability.md) | [Product Sense](topics/product-sense/), [Metrics](topics/metrics/) → [Leadership](topics/leadership/), [Execution](topics/execution/) | [Capstone](tracks/engineering-manager/capstone.md) |
 
-Each track's README also lists a supplementary topic pair — add it as a ninth and tenth session if your group wants to go deeper.
+Each track's README also lists two topics under "When the work calls for them" — add them as a ninth and tenth session if your group wants to go deeper.
 
 ## Coordinating your group
 

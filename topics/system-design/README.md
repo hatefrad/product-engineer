@@ -26,8 +26,13 @@ Connecting technical decisions to product outcomes is the defining capability of
 | [Designer](../../tracks/designer/) | Phase 2 — enough technical fluency to read the build and earn engineering peer status |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phases 3–4 — making the case for technical investment in product terms |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Product Strategy](../product-strategy/) — architecture should serve the strategy; these topics are deeply connected
 - [Execution](../execution/) — technical debt and build vs. buy decisions shape execution capacity
 - [Metrics](../metrics/) — system performance (latency, reliability, availability) is a product quality metric
+- [Ending Things](../ending-things/) — a feature nobody needs is debt you can remove outright

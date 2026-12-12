@@ -24,7 +24,14 @@ User evidence is what grounds product opinions in every track: it gives you the 
 | [Designer](../../tracks/designer/) | Phase 1 — likely your strength already; here it grounds outcomes, not just mockups |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 2 — direct user contact is required work, not delegation |
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 1: Find the problem](../../foundations/01-find-the-problem.md) — module 02 is the core reading; module 01 is optional
+
 ## Related Topics
 
 - [Product Sense](../product-sense/) — the framework for turning research into product decisions
 - [Metrics](../metrics/) — what to measure after you've understood what users need
+- [Working with Sales, Support & Success](../working-with-customer-teams/) — the customer-facing teams hold evidence you can't get from interviews alone

@@ -150,6 +150,37 @@ A few practices that help:
 
 **Tie it to a decision.** When research is abstract ("we should understand our users better"), it gets deprioritized. When it's tied to a specific upcoming decision ("we need to understand the export workflow before we commit to building this"), it feels urgent. Always frame discovery work in terms of the decision it's informing.
 
+### The Discovery Log
+
+One entry a week, and one review a month. Keep both in a place the whole team can read.
+
+```
+## Discovery Log — week of [date]
+
+**Touchpoint:** [call / tickets read / recordings watched], [who or how many]
+**Observations** (3–5, their words where possible):
+- [ ]
+- [ ]
+- [ ]
+**What surprised me:**
+**Where it goes on the tree:** [new opportunity / strengthens an existing one / suggests a solution / nowhere yet]
+**Assumption it bears on:** [which one, and whether confidence went up or down]
+
+## Monthly Review — [month]
+
+**Themes that appeared in more than one week:**
+**What changed since last month:**
+
+**Assumption backlog:**
+| Assumption | Impact if wrong | Confidence | Evidence so far | Next test |
+|------------|-----------------|------------|-----------------|-----------|
+|            |                 |            |                 |           |
+
+**Decision this informs:** [the planning item, and what the evidence says about it]
+**Weeks missed this month:** [n]
+```
+
+
 ---
 
 ## Common Mistakes

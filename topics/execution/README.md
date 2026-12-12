@@ -27,6 +27,14 @@ Scope is where product judgment meets delivery reality, and scoping well is a le
 | [Designer](../../tracks/designer/) | Phases 2–3 — scoping what you ship yourself, from a working artifact to an owned surface |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 3 — protecting scope is a core product responsibility |
 
+## In Foundations
+
+[Product Engineer Foundations](../../foundations/) puts this topic to work on a supplied case:
+
+- [Unit 3: Choose a bet](../../foundations/03-choose-a-bet.md) — module 03 is optional
+- [Unit 4: Design and scope the change](../../foundations/04-design-and-scope.md) — module 04 is the core reading; module 01 is optional
+- [Unit 5: Ship and observe](../../foundations/05-ship-and-observe.md) — module 02 is optional
+
 ## Related Topics
 
 - [Metrics](../metrics/) — define success before scoping; the metric shapes what's in and what's out
@@ -34,3 +42,5 @@ Scope is where product judgment meets delivery reality, and scoping well is a le
 - [Product Sense](../product-sense/) — the prioritization framework that drives scope choices
 - [Writing for Product](../writing-for-product/) — scope gets decided and defended in a one-pager or decision doc before any code is written
 - [Prototyping with AI](../prototyping-with-ai/) — a working prototype is an execution accelerant: it de-risks scope and tests an assumption before you commit a sprint to it
+- [Design Craft for Engineers](../design-craft/) — module 04 walks a flow before release; design craft covers the states and interaction decisions that walk checks
+- [Launch & Go-to-Market](../launch-and-go-to-market/) — execution gets the change to users; launch gets users, support, and sales ready for it

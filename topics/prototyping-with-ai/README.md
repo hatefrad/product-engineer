@@ -28,8 +28,13 @@ Cheap prototyping is a lever in every track — it lets a working artifact, rath
 | [Designer](../../tracks/designer/) | Phase 2 — AI-assisted building is what makes shipping a working artifact newly tractable for a designer |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 4 — you're the one deciding when a prototype is proof and when it's debt, and holding the prototype-to-production line for the team |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Execution](../execution/) — a prototype is the cheapest way to de-risk scope and shipping decisions before committing a sprint; prototyping is an execution accelerant, not a detour
 - [User Research](../user-research/) — prototypes double as discovery artifacts; a working thing in front of a user surfaces reactions that a mockup or an interview question can't
 - [Writing for Product](../writing-for-product/) — the spec and the prototype are complementary, not rivals: the prototype resolves the experience and feasibility risk, the document resolves alignment on scope and commitment
+- [Building AI Features](../building-ai-features/) — this topic is about building with AI tools; that one is about shipping a feature whose output comes from a model

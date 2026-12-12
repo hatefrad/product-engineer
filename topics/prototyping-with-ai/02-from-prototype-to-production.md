@@ -81,6 +81,36 @@ The reviewer's job is unchanged by how the code was produced: understand every l
 
 Sort the prototype's code by risk. The parts that touch security, money, user data, or anything hard to reverse get rebuilt to production standard with full review — assume the prototype version is wrong until proven otherwise. The parts that are simple, isolated, and genuinely reviewable can be harvested. Make the sort explicit so that "we kept this" is always a decision someone made, never something that happened while no one was looking.
 
+### The Gap Review
+
+Fill this in when someone proposes shipping a prototype. Do it in writing, with the people who will own the code.
+
+```
+## Gap Review: [prototype] — [date]
+
+**What the prototype taught us** (kept whatever happens to the code):
+
+| Production needs | Exists in the prototype today | To build | Estimate |
+|------------------|-------------------------------|----------|----------|
+| Error handling | | | |
+| Input validation and edge cases | | | |
+| Security and authorization | | | |
+| Observability | | | |
+| Tests | | | |
+| Performance and scale | | | |
+
+**Credentials:** [confirm that none from the prototype carry into production, and where production secrets will live]
+
+**The code, sorted by risk:**
+| Part | Touches security, money, user data, or something hard to reverse? | Rebuild or harvest | Reviewed by, and can explain every line |
+|------|---------------------------------------------------------------------|--------------------|------------------------------------------|
+|      |                                                                     |                    |                                          |
+
+**Decision:** [throw away and rebuild / harvest selectively], made by [name] on [date]
+**Work to reach production:** [estimate], against [time spent] on the prototype
+```
+
+
 ---
 
 ## Common Mistakes

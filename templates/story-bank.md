@@ -1,6 +1,13 @@
-# Story Bank Template
+# Story Bank Template — General Version
 
-Copy-ready version of the template from [tracks/staff-engineer/story-bank/template.md](../tracks/staff-engineer/story-bank/template.md), generalized across tracks. See the track-specific versions below for role-specific competencies and tips.
+This is the general template, for any role. If you're following Foundations or a role track, use that path's version instead. It has the same format, plus a competency grid and tips written for your transition:
+
+- [Software Engineer](../foundations/story-bank.md), for engineers following Product Engineer Foundations
+- [Staff Engineer](../tracks/staff-engineer/story-bank/template.md)
+- [Founding Engineer](../tracks/founding-engineer/story-bank/template.md)
+- [Technical PM](../tracks/technical-pm/story-bank/template.md)
+- [Designer](../tracks/designer/story-bank/template.md)
+- [Engineering Manager](../tracks/engineering-manager/story-bank/template.md)
 
 Your story bank is how you prove the transition has happened. Anyone can say "I think like a product engineer." Stories are evidence — for interviews, promotion packets, and internal credibility.
 
@@ -52,15 +59,3 @@ Metric that moved. What became possible that wasn't before.]
 [What did this teach you about product engineering?
 What do you do differently now?]
 ```
-
----
-
-## Track-Specific Templates
-
-Each track's template adds its own purposes, competency grid, and tips for that transition:
-
-- [Staff Engineer](../tracks/staff-engineer/story-bank/template.md)
-- [Founding Engineer](../tracks/founding-engineer/story-bank/template.md)
-- [Technical PM](../tracks/technical-pm/story-bank/template.md)
-- [Designer](../tracks/designer/story-bank/template.md)
-- [Engineering Manager](../tracks/engineering-manager/story-bank/template.md)

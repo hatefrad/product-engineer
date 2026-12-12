@@ -86,6 +86,45 @@ The engineering enabler behind all of this: because you built entitlements and p
 
 **Make "change the price" a configuration operation, not a deploy.** The test of a healthy monetization layer is whether the business can change a price, move a feature between tiers, or launch a new plan without an engineering project. If it can't, that's the highest-leverage thing to fix — it's what turns pricing from a one-time decision into an ongoing capability.
 
+### The Monetization Layer Review
+
+Run this review once on the system you have. The first table shows how much of pricing the business can change without you.
+
+```
+## Monetization Layer Review — [date]
+
+**Can the business do each of these without a deploy?**
+| Change | Today (configuration / code change / project) | What blocks it |
+|--------|-----------------------------------------------|----------------|
+| Change a price | | |
+| Move a feature between plans | | |
+| Launch a new plan | | |
+| Keep existing customers on their old terms | | |
+
+**Entitlements**
+- The one place the product asks: [the resolver, or "none: plan checks in N places"]
+- Plan, entitlements, and enforcement points kept separate: [yes / no, where they blur]
+
+**Billing provider**
+- Delegated to the provider: [ ]
+- Ours: [entitlements, metering if usage-based, the mapping between our product model and the provider's objects]
+- Provider events we handle, whether each is idempotent, and how we'd see one fail: [ ]
+- Reconciliation job: [how often it runs, the last drift it found]
+
+**Metering (if any price depends on usage)**
+- Each unit counted exactly once: [how]
+- A disputed bill can be traced to events: [yes / no]
+- Fresh enough to enforce limits and warn the customer: [delay]
+- Metered total matches billed total: [how it's checked]
+
+**What we measure:** conversion by plan [ ], upgrade and downgrade rates [ ], revenue retention [ ], distribution of metered usage [ ]
+**The next price or packaging change will be tested by:** [cohort rollout / grandfathering / packaging test / willingness-to-pay research]
+**Counter-metric for that change:** [what would show it looked good and wasn't]
+
+**Highest-leverage fix:** [ ]
+```
+
+
 ---
 
 ## Common Mistakes

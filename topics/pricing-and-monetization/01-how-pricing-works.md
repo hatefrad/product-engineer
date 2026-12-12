@@ -74,6 +74,36 @@ Price also signals positioning. A number is a message. Charge €9/month and you
 
 **Look for the WTP research that already exists.** You may not run a pricing study, but sales calls, churn interviews, and support tickets are full of WTP signal. "We'd have paid double if it did X." "We churned because it wasn't worth it at that price." Someone in your company is hearing this. Go find them.
 
+### The Value Metric Check
+
+Fill this in when a value metric is proposed, before anyone commits to a price built on it.
+
+```
+## Value Metric Check: [product or plan] — [date]
+
+**Proposed value metric:** one unit of [what]
+**Why this unit:** [how the customer's value grows with it]
+
+| Test | Answer | Evidence |
+|------|--------|----------|
+| Does it track value? When the customer gets more, does it go up? | | |
+| Can the customer predict their bill? | | |
+| Can we count it to billing-grade accuracy today? | | |
+| Can a customer get the value while avoiding the count? | | |
+
+**What it costs to meter:** [build, run, what must be idempotent, auditable, and reconcilable]
+**A simpler metric that tracks value nearly as well:** [metric, and what is lost]
+
+**Willingness to pay, from what we already have:**
+| Source (sales call, churn interview, ticket) | What was said | Segment |
+|----------------------------------------------|---------------|---------|
+|                                              |               |         |
+
+**How the price is being set:** [cost-plus / competitor-based / value-based, and the anchor used]
+**The first price is a hypothesis.** What we'll watch: [ ]. When we revisit it: [date]
+```
+
+
 ---
 
 ## Common Mistakes

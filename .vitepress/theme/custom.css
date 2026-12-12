@@ -1,0 +1,15 @@
+/* README.md is both the repository's front page and the site's home page.
+   Elements marked repo-only (the badge row with the "Read online" link) are
+   for GitHub readers and are hidden on the site. GitHub ignores the class. */
+.repo-only {
+  display: none;
+}
+
+/* Many pages put a horizontal rule before a section heading. The default theme
+   also draws a line above every section heading, so the two showed as a double
+   line. Keep the rule and drop the heading's own line. */
+.vp-doc hr + h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: 32px;
+}

@@ -261,3 +261,199 @@ These complete the [rubric](rubric.md)'s list of defensible alternatives. They'r
 - sets an end date and a decision rule
 
 **Roll back everything.** Hard to defend. The matched-address path shows no guardrail signal and fixes broken states. It earns full credit only if the note gives a reason outside the supplied evidence and labels it as an assumption.
+
+---
+
+## The AI Module
+
+> **Read this after you've finished Unit 9.** It includes the summary results and a decision based on them.
+
+One complete submission for Units 7–9, by the same learner. As before, it's one defensible path, not the answer key.
+
+---
+
+## Unit 7: Model-fit brief
+
+**The request as it arrived:** "Add AI summaries to threads so new members can catch up."
+
+**The task, without the model:** a member opens a long thread they weren't part of and needs to know what was decided and whether anything is waiting on them (N3), without reading every message. Not everyone has this need: N4's threads were short, and N2 asked a person and got the answer in two minutes.
+
+**Who has this task:**
+- New members: 893 of 2,550 (35.0%) open at least one long thread in their first 7 days. That is 2,754 first views, 9.0% of all their first views.
+- Members who joined earlier: 38,000 of the 41,300 long-thread first views in four weeks (92.0%), 14,820 of them shortly after time away. The request names the smaller group. For the larger one I have usage data and two interviews. Only E1 describes wanting help catching up.
+
+**How it's done today (baseline):**
+- 1,074 of 2,754 new-member first views of long threads (39.0%) reach the newest message. Median time in the thread: 2 minutes 40 seconds.
+- 9 of 60 first replies by new members in long threads (15.0%) re-raise something already settled.
+- A person who knows the product writes "what a newcomer needs" in a median of 6 minutes per thread.
+
+**What the inputs look like:** of 150 sampled threads, 63 (42.0%) have a clear decision in one or two messages, 36 (24.0%) have a decision that is spread out or changed, 30 (20.0%) have no decision yet, and 21 (14.0%) have nothing to catch up on. So 99 threads (66.0%) contain a decision to find. Pins already mark the decision in 11 of 150 (7.3%).
+
+**Options compared:**
+
+| Option | Share of the need it covers | Cost (days) | What can go wrong | How the reader would notice |
+|--------|-----------------------------|------------:|-------------------|-----------------------------|
+| P: jump to latest, "since you joined" marker | Puts the newest message one click away. Today 1,680 of 2,754 first views (61.0%) don't reach it. Says nothing about what was decided. | 1 | Nothing it shows can be wrong, but a reader may skip context they needed | Reading back from the marker |
+| Q: mark as decision | Up to the 99 threads with a decision, but only where someone marks it. Pins are a rough guide, since pinning is a different action: 14 of 150 threads have one, and 11 of those mark the decision. | 3 | A marked decision is later replaced and nobody updates the mark | The date on the mark, and the messages after it |
+| S: *Catch me up* on request, with sources | The 99 threads with a decision, plus "no decision yet" for 30 | 9 | A stale or invented decision; a missed one | Opening the cited message and what follows it. A missed decision can't be noticed this way. |
+| T: automatic summaries | Same as S, shown to everyone | 11 | The same errors, shown to people who didn't ask | Same as S. Whether those readers would check is unknown. |
+
+**If a model is used:**
+- Job: given the messages in a long thread that the reader is allowed to see, produce what was decided, what's still open, and what's waiting on the reader, each with its source message, so the reader can reply or act without reading the whole thread. They check a line by opening the message it cites.
+- Worst wrong answer: a decision that was later replaced, or one nobody made. The reader acts on it. N6: "I'd have built the wrong thing."
+- When no summary is available: the *Jump to latest* link from P.
+
+**Recommendation:** build P first (1 day), then S on request (9 days). Ten of 15 days, leaving room for the evaluation to go badly.
+
+**Left out, and why:** T and U. Nothing shows anyone wants answers they didn't ask for, and automatic summaries put every error in front of every reader. Q is the strongest alternative and my fallback.
+
+**What we don't know:** whether a correct summary changes what a newcomer does. Whether members who joined earlier want this. How any version performs on threads no new member opened.
+
+**What would change this recommendation:** if the evaluation can't get stale and invented decisions to a level customer success accepts, I'd ship P and Q and no model. If the request were truly only for new members, the audience (893 members in three weeks) is small enough that R, a note from the owner, deserves a look.
+
+**Reasoning:** the demo answered "can a model summarize a thread?" The evidence I needed was different: what newcomers want (decisions, not recaps), how often a thread has one (66.0%), and what they do today. The surprise was the audience. The request is about new members, and they make 8.0% of the relevant first views.
+
+---
+
+## Unit 8: Build and quality plan
+
+**Version and model:** version 2 (structured with sources) on Large, called by its **pinned version**. I gave up version 1's lower count of missed decisions (12 against 15). The source check dropped a line in 23 of 150 summaries, which may explain some of the difference. I'd read the dropped lines against the missed decisions to find out. Either way, I'd rather a reader ask a question than act on a line with nothing behind it. Small is six times cheaper and three times faster, with 27 missed and 16 stale. I'll revisit it once the feature is stable. Pinned, because I want behavior to change when I've re-run the set and not before.
+
+**Pipeline:**
+1. Member presses *Catch me up*.
+2. Load the thread's messages **that this member can see**. Hidden messages are never loaded.
+3. If the thread has more than 400 messages or isn't in English, show the out-of-scope notice. No request is made.
+4. Build the request: versioned instructions, then the messages with their IDs.
+5. Call Large (pinned), with a 25-second limit.
+6. Check the output: it parses; every line has at least one cited ID and a quote; every cited ID was in the request; the cited message contains the quoted words. Drop lines that fail, and tell the reader when any were dropped. Show "no decision found" only when the model returned that, never because lines were dropped. If every line is dropped, show the "couldn't check" state.
+7. Show the three lists. Each line links to its message and shows that message's date.
+8. Log the request, output, versions, dropped lines, time, and cost for 30 days.
+
+**Rules, and where each is enforced:**
+
+| Rule | Enforced in |
+|------|-------------|
+| Never include anything from a message the reader can't see | The request (step 2). With an instruction alone it failed in 4 of 18; with removal it's 0 of 18 by construction. |
+| Every line quotes a message the reader can see | Code check (step 6). It confirms the quote is real, not that the quote supports the line. That part is graded by people on the evaluation set. |
+| No summary for threads over 400 messages or not in English | Code (step 3) |
+| Say so when there's no decision | Instructions only. Code keeps that separate from lines it dropped: a dropped decision is never shown as "no decision." |
+
+**Error cost table** (version 2. The first five rows are the 132 English threads. The last row is all 18 history-hidden threads, whatever their language):
+
+| Kind of error | Rate in chosen version | Who notices, when | Cost | Rate or rule | Limit at launch |
+|---------------|-----------------------:|-------------------|------|--------------|----------------:|
+| Stale decision | 7 of 132 (5.3%) | A colleague, days later | Wrong work done | Rate | 6 in 100 |
+| Invented decision | 1 of 132 (0.8%) | A colleague, days later | Wrong work done, and trust | Rate | 1 in 100 |
+| Missed decision | 9 of 132 (6.8%) | The reader, when they ask | A question | Rate | 10 in 100 |
+| Wrong person | 3 of 132 (2.3%) | The person named | A correction | Rate | 3 in 100 |
+| Too long | 4 of 132 (3.0%) | The reader | Seconds | Rate | 5 in 100 |
+| Hidden content shown | 0 of 18 | Possibly nobody | A breach | Rule | 0, enforced in code |
+
+**Scope at launch:** English threads of 31 to 400 messages, any member, on request.
+
+**Why this scope:** on English threads, 20 of 132 summaries (15.2%) have an error, and each kind of error is inside its limit in the table above. On the others it's 9 of 18 (50.0%). None of the 150 sampled threads had more than 400 messages, so the length limit costs nothing I measured. Any member, because members who joined earlier make 92.0% of long-thread first views. The sample covers only new members' first views, so before the flag goes past 50% I'd grade a sample of earlier members' threads against the same limits. On request, because an error then reaches only someone who asked, and because it costs less. I can't narrow by kind of thread: 8 of the 9 stale errors across all 150 threads are in threads where the decision was spread out or changed, and the feature can't tell which threads those are before it reads them.
+
+**Left out of scope, and what those readers get instead:** threads not in English and threads over 400 messages get a notice and *Jump to latest*.
+
+**States:**
+
+| Situation | What the reader sees | Way forward |
+|-----------|----------------------|-------------|
+| No decision found | "No decision found in the messages you can see," then anything still open | Links to the open questions' messages, or *Jump to latest* |
+| Some lines failed the check | The lines that passed, with "Some lines couldn't be checked and were left out." | Read the thread, or *Jump to latest* |
+| Every line failed the check | "We couldn't produce a summary we could check for this thread." | *Jump to latest* |
+| Out of scope | "Summaries aren't available for this thread yet." | *Jump to latest* |
+| Still working | Progress text | Can keep reading the thread |
+| No answer after 25 seconds | "That took too long." | *Jump to latest*, and try again |
+| The request failed | "We couldn't produce a summary." | *Jump to latest*, and try again |
+| A line is wrong | The line, its date, its source link, *Something's wrong* | Open the source; report it |
+
+**Signals to watch:** reviewed weekly, by me. I investigate if reports pass 4 per 100 summaries seen, if stale reports double from one week to the next, if the share of summaries where a cited message is opened falls below 25%, or if more than 20% of summaries lose a line to the check (it was 23 of 150, 15.3%, in the evaluation).
+
+**Evaluation set re-run:** on any change to the instructions, checks, or model version, and on the first Monday of each month.
+
+**Prediction (dated 10 July 2026):**
+- Members who try it: 25% of eligible (15–35%).
+- First-week users still using it in week 4: 25% (15–35%).
+- Reports per 100 summaries seen: 2 (1–4).
+- New members posting within 7 days: +1 point (−2 to +4), which I don't expect the rollout to be able to detect.
+- Trying it or coming back: below range, remove S and keep P. Above range, check cost and waiting before widening.
+- Reports: above range, find the kind and narrow the scope. Below range, read a sample of summaries myself, because reports undercount errors.
+- Posting: below range, stop the rollout and look for harm. Above range, check the interval before claiming anything.
+- If all four are inside their ranges, roll out to everyone.
+
+**Reasoning:** stale decisions are the weak point. 5.3% is just under the limit I set, and I set that limit knowing it. What makes it acceptable is that every line carries its date and its source, and that the signal I'm watching is the one that would move. If that isn't enough, the fix is outside the model: a way for people to mark decisions (Q).
+
+---
+
+## Unit 9: Decision note, 1 September 2026
+
+**Prediction vs result:** I predicted 25% would try it (15–35%); **35.0%** did (3,115 of 8,900), the top of my range. I predicted 25% of first-week users still using it in week 4 (15–35%); it was **34.0%** (476 of 1,400). I predicted 2 reports per 100 summaries seen (1–4); over the four weeks it was **3.6** (228 of 6,399), inside my range, but it went from 2.1 in the first fortnight to 5.1 in the second. I predicted +1 point in new members posting (−2 to +4); the estimate was +1.5, with an interval that includes zero. All four came in inside my ranges, and my own rule for that was to roll out to everyone. I'm overriding it, because the four-week report rate hides a rise that began when the model changed. I underestimated demand and assumed the model would stay put.
+
+**Adoption:**
+- Tried: 3,115 of 8,900 eligible members (35.0%).
+- Still using in week 4: 476 of 1,400 first-week users (34.0%), after 574 (41.0%) and 490 (35.0%). The weekly share is leveling off at about a third. The counts don't say whether it's the same people each week.
+- Who uses it: 236 of the 3,115 are new members (7.6%). New members were more likely to try it: 236 of 430 eligible (54.9%), against 2,879 of 8,470 earlier members (34.0%). Earlier members supply most of the users because there are far more of them.
+
+**Requests:** 7,900. Seen: 6,399 (81.0%). Failed or cancelled: 316 (4.0%). Finished after the member left: 1,185 (15.0%).
+
+**Cost:** $142.20 for four weeks in half the workspaces (7,900 × 1.8 cents). 2.2 cents per summary seen, 4.9 cents per summary used (2,880 had a cited message opened or a reply within 24 hours). A summary generated automatically on every eligible first view would have cost $352.80 for the same period (19,600 × 1.8 cents). That is small next to nine days of build time, so cost isn't my first concern.
+
+**Problems reported:** 69 reports on 3,300 summaries seen (2.1 per 100), then 159 on 3,099 (5.1 per 100). Per 100 summaries seen, stale decisions went from 0.6 to 2.5 (20 to 76 reports). Every other kind rose by less: missed 0.7 to 1.3, wrong person 0.3 to 0.5, invented 0.1 to 0.2, and "not an error, or something else" 0.5 to 0.8. The rise could come from more errors, from members reporting more readily, or both. Reports alone can't separate them.
+
+**What changed on 17 August, and how we know:** the provider moved the Large alias to a new version, and our configuration called the alias. The evaluation set is the stronger evidence: on the same 150 threads, stale decisions went from 9 to 17 while every other kind stayed within two of where it was. That is good reason to believe the new version is worse at this one thing. It was a single run on each version, so I wouldn't put an exact size on it.
+
+**What should have caught it:** a pinned version, which my Unit 8 plan had and the shipped configuration didn't. Failing that, a weekly check of reports per 100. The fortnight from 17 August averaged 5.1, so at least one of its two weeks was over my threshold of 4. The counts here can't say which. As it was, Mara raised it 7 days after the change, from three support tickets, and the evaluation was re-run 9 days after.
+
+**Trust:**
+- Checking sources: the 310 members who saw five or more summaries opened a cited message on 273 of their 620 first and second summaries (44.0%) and on 171 of their 900 fifth and later ones (19.0%). They check less as they go. That could be trust, or easier threads later on. I can't compare them with other members, and I don't know how much of the drop came after 17 August. The first change planned for next cycle makes checking cheaper.
+- After a bad result: 131 of the 205 members who reported a problem (63.9%) asked for no more summaries through 30 August. Some of them may have given up. Others reported late in the period or never opened another long thread. I'd tell reporters what happened to their report.
+
+**Outcome against control:**
+- New members posting within 7 days: 40.0% (512 of 1,280) against 41.5% (527 of 1,270), **+1.5 points**, approximate 95% interval −3.0 to +6.0. Both arms had P, so this is the effect of offering S on top of it. The interval allows a small harm, no effect, or a useful gain. I also don't know how many of these 1,270 opened an eligible thread. In Stage 4, about a third of new members opened a long thread in their first week.
+- Replies that re-raised something settled: 12 of 80 in control, 8 of 80 in treatment. Inside treatment, 2 of 31 after seeing a summary and 6 of 49 without. It points the right way on small counts of members who replied at all, and the comparison inside treatment isn't randomized.
+
+**Decision: change.**
+
+**This week:**
+- Wed 2 Sep: re-run the set on the earlier pinned version. If stale decisions are back near 9 and every kind is inside its launch limit on English threads, point the configuration at it. Write the model change note and tell support.
+- By Fri 4 Sep: add the weekly check and an alert when reports pass 4 per 100 summaries seen.
+- Hold the flag at 50%. Roll out to everyone only after two full weeks at 3 reports per 100 or fewer, with stale reports back near 0.6 per 100 and a sample of production summaries I've read myself inside the launch limits.
+
+**Next cycle:**
+- Show how many messages came after each cited decision, with a link to them, so a reader can see when a decision might have moved on.
+- Build Q (mark as decision, 3 days) and pass marked decisions, with dates, into the request.
+- Evaluate the provider's new version with those changes in place. The pinned version is retired on 30 November, so this is scheduled work with a date.
+
+**Rejected alternative, and why:** rolling out to everyone now. Use is strong and the four-week bill was $142.20. I rejected it because the kind of error that rose is the one Mara called the worst of the common ones, frequent users open sources less often on later summaries, and I'd be doubling the audience for a version that did worse on the 26 August evaluation. I also rejected removing S: a third of first-week users are still using it a month on.
+
+**Remaining uncertainty:** how many stale decisions go unreported. Whether the feature helps members who joined earlier, since no outcome was measured for them. How much of the rise in reports was the model.
+
+**What would change this decision:**
+- If stale reports don't fall back toward 0.6 per 100 after pinning, I'd keep holding the rollout and look for other explanations, such as a change in the threads being summarized or in how readily members report.
+- If members mark decisions readily once Q exists, I'd test building summaries from marked decisions first.
+- If repeat use drops below a quarter of first-week users, I'd reopen the question of removing it.
+
+**What we learned:** most of the people who use the feature aren't the ones in the request, though new members were the likelier to try it. No outcome has been shown for either group yet. What nearly went wrong had nothing to do with the prompt: one configuration value let the feature's behavior change on a date nobody at Teamloft chose.
+
+---
+
+## How the AI module scores
+
+| Criterion | Score | Where it shows |
+|-----------|-------|----------------|
+| Model fit | 2 | Unit 7 states the task without the model, sizes both groups in their own units, gives a baseline, and compares options without a model fairly. |
+| Quality bar | 2 | Unit 8 gives each kind of error a cost and a limit, enforces the hidden-message rule in the request, justifies the scope with counts, and names stale decisions as the weak point. |
+| Operating judgment | 2 | Unit 9 counts over summaries seen, reads repeat use as a curve, uses the evaluation re-run to connect the rise in stale reports to the alias, says what each comparison can't show, and avoids claiming an effect on posting. |
+
+---
+
+## Alternative Unit 9 decisions that earn full credit
+
+**Keep and roll out to everyone.** Full credit if the note pins the earlier version first and confirms it on the evaluation set, sets a report-rate trigger for turning the flag back down, and explains why the falling rate of source-checking is acceptable or what will be done about it.
+
+**Replace with something simpler** (Q, with P kept). Full credit if the note uses the pin rate (14 of 150 sampled threads) as a rough guide to how often decisions would be marked, says why marking could differ from pinning, accepts losing a feature a third of first-week users returned to, and says what result would bring the summary back.
+
+**Remove.** Hard to defend on this evidence. It earns full credit only if the note argues that stale decisions can't be brought under an acceptable limit, shows what that limit is and who set it, and keeps P.
+
+**Keep exactly as shipped.** Doesn't earn full credit. Leaving the configuration on the alias means the same thing can happen again on the provider's next release.

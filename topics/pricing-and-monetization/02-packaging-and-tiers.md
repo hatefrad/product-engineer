@@ -89,6 +89,35 @@ These aren't corner cases you handle later. They *are* the packaging design, and
 
 **Choose the value metric with billing in mind.** Usage-based sounds great in a pricing meeting and requires billing-grade metering to deliver. If you don't have that infrastructure, either build it deliberately (module 03) or choose a metric you can actually count accurately today. Announcing usage pricing you can't meter cleanly is how you end up issuing refunds and losing trust.
 
+### The Gate Proposal
+
+Fill this in when someone proposes gating a feature or adding a limit. The boundary table is the part that gets skipped.
+
+```
+## Gate Proposal: [feature or limit] — [date]
+
+**What is gated, and on which plans:**
+**Kind of gate:** [on/off / quantitative limit / behavior or quality difference]
+**Why this is the boundary:** [which segment values it, and which doesn't need it]
+**Upgrade trigger:** [the constraint a customer feels on the lower plan]
+
+**At the boundary:**
+| Situation | What the customer sees | What happens to their data |
+|-----------|------------------------|----------------------------|
+| Reaches the limit mid-cycle | | |
+| Downgrades with more than the lower plan allows | | |
+| Trial ends | | |
+| Is on an old plan | | |
+
+**Cost of the gate:** [build estimate, new code paths, what has to be counted]
+**If it depends on usage:** [can we meter it to billing-grade accuracy today? If not, what we'd build, or which metric we'd use instead]
+**A cheaper gate that gets most of the value:** [ ]
+**Modeled as data:** [the entitlement's name, and where it is configured]
+
+**Decision:** [gate as proposed / gate the cheaper way / don't gate], because [ ]
+```
+
+
 ---
 
 ## Common Mistakes

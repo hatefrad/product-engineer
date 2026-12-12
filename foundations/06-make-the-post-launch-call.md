@@ -76,7 +76,7 @@ This extends the [Decision Log](../templates/decision-log.md) with the predictio
 
 1. Check your note against the **Interpretation of results** row of the [rubric](rubric.md).
 2. Then read the [worked submission](worked-submission.md), which has all six outputs for this case and the reasoning behind them. It shows one defensible path, not the answer key. The rubric lists alternative decisions that earn full credit.
-3. Score each of your six outputs against the [rubric](rubric.md). Where you score lower than the worked submission, decide whether that's a reasoning gap or a legitimate difference in judgment. The rubric explains how to tell.
+3. Score yourself on each of the five criteria in the [rubric](rubric.md), using your six outputs as the evidence. Where you score lower than the worked submission, decide whether that's a reasoning gap or a legitimate difference in judgment. The rubric explains how to tell.
 
 ---
 
@@ -84,4 +84,4 @@ This extends the [Decision Log](../templates/decision-log.md) with the predictio
 
 Schedule the decision meeting before launch, bring the decision note as a draft with the numbers filled in, and add it to the team's decision log afterward. The prediction matters even more at work, where nobody else will notice if you quietly revise what you expected.
 
-**Previous:** [Unit 5](05-ship-and-observe.md) · **Back to:** [Foundations syllabus](./)
+**Previous:** [Unit 5](05-ship-and-observe.md) · **Back to:** [Foundations syllabus](./) · **Optional next:** [Unit 7: Decide whether a model belongs](07-decide-whether-a-model-belongs.md), the start of the optional AI module

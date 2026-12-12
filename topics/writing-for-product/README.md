@@ -26,6 +26,10 @@ Writing is the medium every other product skill travels through: a metric nobody
 | [Designer](../../tracks/designer/) | Phase 3 — the case for a design decision has to be written to travel past the review |
 | [Engineering Manager](../../tracks/engineering-manager/) | Phase 4 — the post-launch review you write is the artifact the org actually reads; writing scales your judgment past the rooms you're in |
 
+## In Foundations
+
+No [Product Engineer Foundations](../../foundations/) unit reads from this topic. If you haven't yet taken one product problem from a vague complaint to a post-launch decision, start there and come back.
+
 ## Related Topics
 
 - [Leadership](../leadership/) — influence without authority is mostly influence through documents; writing is how ideas get heard and acted on
