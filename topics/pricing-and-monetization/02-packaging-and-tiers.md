@@ -150,7 +150,7 @@ Fill this in when someone proposes gating a feature or adding a limit. The bound
 
 - [Pricing Models](https://docs.stripe.com/products-prices/pricing-models) — Stripe. A concrete, engineer-facing walkthrough of flat-rate, per-seat, tiered, and usage-based models and how each is represented in a billing system. Grounds the abstract trade-offs in real mechanics.
 - [Growth Unhinged](https://www.growthunhinged.com/) — Kyle Poyar. Ongoing, data-rich writing on usage-based pricing, packaging, and how modern SaaS and AI companies structure their plans. The best current source on where packaging is heading.
-- [Pricing Strategy](https://www.reforge.com/blog/pricing-strategy) — Reforge. Frameworks for tiering and packaging decisions from a product-growth perspective, useful for reasoning about which features belong where.
+- [The Good-Better-Best Approach to Pricing](https://hbr.org/2018/09/the-good-better-best-approach-to-pricing) — Rafi Mohammed, Harvard Business Review. How to design a three-tier lineup: what belongs in each tier, and how to keep the cheapest one from pulling customers down.
 
 ---
 

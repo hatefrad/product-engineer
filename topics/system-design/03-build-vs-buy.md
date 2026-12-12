@@ -205,7 +205,7 @@ This decision [frees up / requires] approximately [X] engineering weeks and cost
 
 ## Resources
 
-- [Build vs. Buy: Which is Right for Your Business?](https://cxl.com/blog/build-vs-buy/) — CXL. A clear, practical framework for the decision from a business and operating perspective — directly relevant.
+- [Utility vs. Strategic Dichotomy](https://martinfowler.com/bliki/UtilityVsStrategicDichotomy.html) — Martin Fowler. Separates utility software, which you buy and avoid customizing, from strategic software, which is worth building. A short frame for the first question in any build-or-buy decision.
 - [The Phoenix Project](https://www.amazon.com/Phoenix-Project-DevOps-Helping-Business/dp/1942788290) — Kim, Behr, Spafford. A narrative illustration of the build trap and its consequences for delivery velocity. Useful for understanding the organizational dynamics behind the decision.
 - [Accelerate](https://itrevolution.com/accelerate-book/) — Forsgren, Humble, Kim. The data on what distinguishes high-performing engineering organizations — including how they manage the build vs. buy question in practice.
 - [Staff Engineer](https://staffeng.com/book) — Will Larson. The sections on "doing the right work" and technical strategy include perspective on how senior ICs evaluate the build vs. buy question at the architectural level.

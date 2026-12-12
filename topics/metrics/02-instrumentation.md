@@ -207,8 +207,8 @@ When you're about to add a new event and aren't sure what to call it, work throu
 
 ## Resources
 
-- [Segment's Analytics Academy](https://segment.com/academy/) — Free. The best practical guide to event tracking design, property conventions, and building a tracking plan. Applies regardless of which analytics tool you use.
-- [Amplitude's Event Instrumentation Best Practices](https://amplitude.com/blog/event-instrumentation) — Practical guidance on event naming, property design, and common mistakes from a team that has seen thousands of tracking implementations.
+- [Plan Your Taxonomy](https://amplitude.com/docs/data/data-planning-playbook) — Amplitude Docs. Free. A step-by-step playbook for deciding which events and properties to track and how to name them. Applies whichever analytics tool you use.
+- [The Foundation for Great Analytics Is a Great Taxonomy](https://amplitude.com/blog/event-taxonomy) — Amplitude. Why event naming and property design decide whether the data is usable later, from a team that has seen many tracking setups.
 - [Lean Analytics](https://leananalyticsbook.com/) — Alistair Croll & Benjamin Yoskovitz. Part III covers instrumentation and what to measure at each stage of product development.
 - [Do I Need a Tracking Plan?](https://mixpanel.com/blog/do-i-need-a-tracking-plan-product-data/) — Mixpanel. A walkthrough of why tracking plans matter and how they shape product analytics implementation. Tool-agnostic.
 

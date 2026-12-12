@@ -108,7 +108,7 @@ Use this to prepare a practice prompt and to review the recording afterward. In 
 
 ## Resources
 
-- [Product Sense](https://www.svpg.com/product-sense/) — Marty Cagan, SVPG. A short, canonical statement of what product sense actually is and how it's built — the durable version of what the round is testing.
+- [Product Sense Demystified](https://www.svpg.com/product-sense-demystified/) — Marty Cagan, SVPG. A short, canonical statement of what product sense actually is and how it's built — the durable version of what the round is testing.
 - [Cracking the PM Interview](https://www.crackingthepminterview.com/) — Gayle Laakmann McDowell & Jackie Bavaro. The product-design and estimation chapters map directly onto the engineer's round; read them for the format, discount the market-sizing emphasis.
 - [The Definitive Guide to Mastering Product Sense](https://www.lennysnewsletter.com/p/the-definitive-guide-to-mastering) — Lenny Rachitsky. Practical framing for both product sense interviews and the everyday decisions that build the underlying skill.
 
